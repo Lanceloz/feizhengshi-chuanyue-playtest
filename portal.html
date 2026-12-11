@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover"
+    />
+    <title>《非正式穿越》内测试玩门户</title>
+    <style>
+      :root {
+        --bg: #0c0e16;
+        --card: #151928;
+        --card-soft: #1b2033;
+        --border: rgba(212, 163, 89, 0.42);
+        --gold: #fde68a;
+        --bronze: #d4a359;
+        --cyan: #3de0ff;
+        --violet: #a855f7;
+        --text: #f4efe6;
+        --muted: #94a3b8;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(circle at 20% 10%, rgba(168, 85, 247, 0.16), transparent 45%),
+          radial-gradient(circle at 80% 0%, rgba(61, 224, 255, 0.12), transparent 40%),
+          var(--bg);
+        color: var(--text);
+        font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+        line-height: 1.5;
+        padding: 16px 14px 40px;
+      }
+      .container {
+        max-width: 480px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .card {
+        background: linear-gradient(180deg, rgba(27, 32, 51, 0.94), rgba(18, 21, 34, 0.96));
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      }
+      .hero-card {
+        text-align: center;
+        border-color: rgba(251, 191, 36, 0.65);
+      }
+      .tag-row {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 800;
+        border: 1px solid rgba(212, 163, 89, 0.5);
+        background: rgba(212, 163, 89, 0.14);
+        color: var(--gold);
+      }
+      .badge-cyan {
+        border-color: rgba(61, 224, 255, 0.55);
+        background: rgba(61, 224, 255, 0.14);
+        color: var(--cyan);
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 24px;
+        font-weight: 900;
+        color: var(--gold);
+        letter-spacing: 0.5px;
+      }
+      .subtitle {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .cta-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        padding: 13px 16px;
+        border-radius: 12px;
+        font-size: 15px;
+        font-weight: 900;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: transform 0.12s ease;
+      }
+      .btn:active {
+        transform: scale(0.985);
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #c98932 0%, #9b5c1c 48%, #7c3aed 100%);
+        border-color: #ffd584;
+        color: #fffaf0;
+        box-shadow: 0 6px 20px rgba(212, 163, 89, 0.28);
+      }
+      .btn-cyan {
+        background: linear-gradient(135deg, rgba(61, 224, 255, 0.22), rgba(168, 85, 247, 0.24));
+        border-color: var(--cyan);
+        color: #e6fbff;
+      }
+      .btn-sm {
+        padding: 8px 12px;
+        font-size: 12.5px;
+        border-radius: 9px;
+      }
+      .section-title {
+        margin: 0 0 10px;
+        font-size: 15px;
+        font-weight: 900;
+        color: var(--gold);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .qr-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      .qr-tabs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        width: 100%;
+      }
+      .qr-tab {
+        padding: 7px 10px;
+        border-radius: 9px;
+        border: 1px solid rgba(212, 163, 89, 0.35);
+        background: rgba(13, 16, 26, 0.85);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+        cursor: pointer;
+      }
+      .qr-tab.active {
+        border-color: var(--cyan);
+        background: rgba(61, 224, 255, 0.16);
+        color: var(--text);
+      }
+      .qr-frame {
+        background: #ffffff;
+        padding: 12px;
+        border-radius: 14px;
+        border: 2px solid var(--bronze);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #qr-canvas {
+        display: block;
+        width: 184px;
+        height: 184px;
+        image-rendering: pixelated;
+      }
+      .url-pill {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 9px;
+        background: #0b0e18;
+        border: 1px solid rgba(61, 224, 255, 0.25);
+        color: #cbd5e1;
+        font-size: 11.5px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        word-break: break-all;
+        text-align: center;
+      }
+      .checklist {
+        margin: 0;
+        padding-left: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        font-size: 13px;
+        color: #e2e8f0;
+      }
+      .checklist li strong {
+        color: var(--gold);
+      }
+      .platform-block {
+        background: rgba(12, 15, 24, 0.85);
+        border: 1px solid rgba(212, 163, 89, 0.28);
+        border-radius: 11px;
+        padding: 11px 12px;
+        margin-bottom: 10px;
+      }
+      .platform-block:last-child {
+        margin-bottom: 0;
+      }
+      .platform-block h3 {
+        margin: 0 0 6px;
+        font-size: 13.5px;
+        color: var(--cyan);
+      }
+      .platform-block ol {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 12px;
+        color: #cbd5e1;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .download-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 8px;
+      }
+      .dl-link {
+        display: inline-flex;
+        align-items: center;
+        padding: 5px 10px;
+        border-radius: 8px;
+        border: 1px solid rgba(61, 224, 255, 0.45);
+        background: rgba(61, 224, 255, 0.12);
+        color: #e6fbff;
+        font-size: 11.5px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .footer-note {
+        text-align: center;
+        font-size: 11.5px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="card hero-card">
+        <div class="tag-row">
+          <span class="badge">第一章 · 大秦异变</span>
+          <span class="badge badge-cyan">双端内测分发门户</span>
+        </div>
+        <h1>《非正式穿越》</h1>
+        <p class="subtitle">
+          时空裂隙突降大秦，灵贼附身权贵篡改历史。草根穿行者携现代奇技打卡救世！
+        </p>
+        <div class="cta-stack">
+          <a class="btn btn-primary" href="./" data-testid="portal-btn-h5">
+            ⚔️ 立即 H5 试玩
+          </a>
+          <a
+            class="btn btn-cyan"
+            href="./?runtime=minigame"
+            data-testid="portal-btn-minigame"
+          >
+            📱 原生小游戏模式试玩（纯 Canvas 壳）
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">📷 手机扫码即玩（离线本地生成二维码）</h2>
+        <div class="qr-box">
+          <div class="qr-tabs">
+            <button
+              type="button"
+              class="qr-tab active"
+              id="qr-tab-h5"
+              data-testid="qr-tab-h5"
+            >
+              H5 试玩二维码
+            </button>
+            <button
+              type="button"
+              class="qr-tab"
+              id="qr-tab-minigame"
+              data-testid="qr-tab-minigame"
+            >
+              小游戏模式二维码
+            </button>
+          </div>
+          <div class="qr-frame">
+            <canvas
+              id="qr-canvas"
+              width="220"
+              height="220"
+              data-testid="portal-qr-canvas"
+              aria-label="内测试玩入口二维码"
+            ></canvas>
+          </div>
+          <div class="url-pill" id="qr-url-text" data-testid="portal-qr-url"></div>
+          <button
+            type="button"
+            class="btn btn-cyan btn-sm"
+            id="btn-copy-portal-url"
+            data-testid="btn-copy-portal-url"
+          >
+            复制当前试玩链接
+          </button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">✅ 本次内测重点体验清单</h2>
+        <ul class="checklist">
+          <li>
+            <strong>三位穿行者体验：</strong>切换胖厨子·老王、富二代·郝有钱、职场牛马·小李，测试固有技手感与超武进化配方。
+          </li>
+          <li>
+            <strong>怪潮密度与压迫感：</strong>留意 03:30 与 09:00 波次的同屏压迫感，持续走位拉扯可存活，原地硬扛会被快速包围。
+          </li>
+          <li>
+            <strong>节奏配乐与 Boss 战：</strong>精英怪时段自动切入紧张摇滚配乐，击退后切回日常英雄主旋律；12:00 迎战双阶段赵高。
+          </li>
+          <li>
+            <strong>双模式 UI 与激励广告：</strong>体验原生小游戏 Canvas 壳（<code>?runtime=minigame</code>），未绑定正式广告位时将安全模拟发放奖励。
+          </li>
+          <li>
+            <strong>一键反馈单：</strong>局内点击右上角「反馈」按钮（<code>btn-tester-feedback</code>）可自动汇总战局与 FPS 简报并一键复制发回。
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">📦 微信小游戏 & TapTap 上传指引</h2>
+        <div class="platform-block">
+          <h3>微信小程序 / 小游戏（wx-minigame）</h3>
+          <ol>
+            <li>运行 <code>npm run build:wx</code>（或下载下方打包产物）获取 <code>wx-minigame.zip</code>（主包校验 &lt; 4 MB）。</li>
+            <li>打开微信开发者工具，导入目录（含 <code>game.js</code>、<code>game.json</code>、<code>project.config.json</code>、<code>weapp-adapter.js</code>）。</li>
+            <li>真机预览即可体验纯 Canvas UI 壳；未绑定正式 <code>adUnitId</code> 时激励视频会自动走内测模拟发放。</li>
+          </ol>
+          <div class="download-row">
+            <a class="dl-link" href="./releases/wx-minigame.zip" download>
+              下载 wx-minigame.zip
+            </a>
+          </div>
+        </div>
+        <div class="platform-block">
+          <h3>TapTap 小游戏 & Web/H5（taptap-minigame / taptap-h5）</h3>
+          <ol>
+            <li>运行 <code>npm run build:taptap</code> 同时生成 <code>taptap-minigame.zip</code> 与 <code>taptap-h5.zip</code>。</li>
+            <li>TapTap 原生小游戏平台上传 <code>taptap-minigame.zip</code>（已内置 <code>iOSHighPerformance: true</code> 与 <code>tap-adapter.js</code>）。</li>
+            <li>TapTap Web/H5 试玩入口直接上传 <code>taptap-h5.zip</code>（根目录含相对路径 <code>index.html</code>）。</li>
+          </ol>
+          <div class="download-row">
+            <a class="dl-link" href="./releases/taptap-minigame.zip" download>
+              下载 taptap-minigame.zip
+            </a>
+            <a class="dl-link" href="./releases/taptap-h5.zip" download>
+              下载 taptap-h5.zip
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <p class="footer-note">《非正式穿越》内测版本 · 全部链接采用相对路径适配子目录部署</p>
+    </main>
+
+    <script>
+      (function () {
+        // Pure offline ISO/IEC 18004 QR Code Encoder (Byte Mode, Level L, Versions 1..8)
+        var EXP = new Array(512);
+        var LOG = new Array(256);
+        (function initGf() {
+          var x = 1;
+          for (var i = 0; i < 255; i++) {
+            EXP[i] = x;
+            EXP[i + 255] = x;
+            LOG[x] = i;
+            x = x << 1;
+            if (x & 0x100) x ^= 0x11d;
+          }
+          LOG[0] = 0;
+        })();
+
+        function gfMul(a, b) {
+          if (a === 0 || b === 0) return 0;
+          return EXP[LOG[a] + LOG[b]];
+        }
+
+        function rsGeneratorPoly(ecCount) {
+          var poly = [1];
+          for (var i = 0; i < ecCount; i++) {
+            var next = new Array(poly.length + 1).fill(0);
+            var root = EXP[i];
+            for (var j = 0; j < poly.length; j++) {
+              next[j] ^= poly[j];
+              next[j + 1] ^= gfMul(poly[j], root);
+            }
+            poly = next;
+          }
+          return poly;
+        }
+
+        function rsEncode(data, ecCount) {
+          var gen = rsGeneratorPoly(ecCount);
+          var res = data.slice();
+          for (var z = 0; z < ecCount; z++) res.push(0);
+          for (var i = 0; i < data.length; i++) {
+            var coef = res[i];
+            if (coef !== 0) {
+              for (var j = 0; j < gen.length; j++) {
+                res[i + j] ^= gfMul(gen[j], coef);
+              }
+            }
+          }
+          return res.slice(data.length);
+        }
+
+        // Level L versions 1..8: [version, totalDataCw, ecCwPerBlock, blocks, alignCoords]
+        var VERSIONS = [
+          { v: 1, totalData: 19, ecPerBlock: 7, blocks: 1, align: [] },
+          { v: 2, totalData: 34, ecPerBlock: 10, blocks: 1, align: [6, 18] },
+          { v: 3, totalData: 55, ecPerBlock: 15, blocks: 1, align: [6, 22] },
+          { v: 4, totalData: 80, ecPerBlock: 20, blocks: 1, align: [6, 26] },
+          { v: 5, totalData: 108, ecPerBlock: 26, blocks: 1, align: [6, 30] },
+          { v: 6, totalData: 136, ecPerBlock: 18, blocks: 2, align: [6, 34] },
+          { v: 7, totalData: 156, ecPerBlock: 20, blocks: 2, align: [6, 22, 38] },
+          { v: 8, totalData: 194, ecPerBlock: 24, blocks: 2, align: [6, 24, 42] }
+        ];
+
+        function toUtf8Bytes(str) {
+          if (typeof TextEncoder !== 'undefined') {
+            return Array.from(new TextEncoder().encode(str));
+          }
+          var out = [];
+          for (var i = 0; i < str.length; i++) {
+            out.push(str.charCodeAt(i) & 0xff);
+          }
+          return out;
+        }
+
+        function buildCodewords(bytes) {
+          var spec = null;
+          for (var i = 0; i < VERSIONS.length; i++) {
+            // 4-bit mode + 8-bit length = 12 bits overhead (~2 bytes)
+            if (bytes.length + 2 <= VERSIONS[i].totalData) {
+              spec = VERSIONS[i];
+              break;
+            }
+          }
+          if (!spec) spec = VERSIONS[VERSIONS.length - 1];
+          var maxBytes = spec.totalData - 2;
+          var payload = bytes.slice(0, maxBytes);
+
+          var bits = [];
+          function pushBits(val, len) {
+            for (var b = len - 1; b >= 0; b--) {
+              bits.push((val >> b) & 1);
+            }
+          }
+          pushBits(4, 4); // Byte mode
+          pushBits(payload.length, 8);
+          for (var j = 0; j < payload.length; j++) {
+            pushBits(payload[j], 8);
+          }
+          var totalBits = spec.totalData * 8;
+          var termLen = Math.min(4, totalBits - bits.length);
+          pushBits(0, termLen);
+          while (bits.length % 8 !== 0) bits.push(0);
+
+          var dataCws = [];
+          for (var k = 0; k < bits.length; k += 8) {
+            var cw = 0;
+            for (var b = 0; b < 8; b++) cw = (cw << 1) | bits[k + b];
+            dataCws.push(cw);
+          }
+          var padBytes = [0xec, 0x11];
+          var pi = 0;
+          while (dataCws.length < spec.totalData) {
+            dataCws.push(padBytes[pi % 2]);
+            pi++;
+          }
+
+          var blockLen = Math.floor(spec.totalData / spec.blocks);
+          var dataBlocks = [];
+          var ecBlocks = [];
+          for (var bIdx = 0; bIdx < spec.blocks; bIdx++) {
+            var block = dataCws.slice(bIdx * blockLen, (bIdx + 1) * blockLen);
+            dataBlocks.push(block);
+            ecBlocks.push(rsEncode(block, spec.ecPerBlock));
+          }
+
+          var finalCws = [];
+          for (var i2 = 0; i2 < blockLen; i2++) {
+            for (var b2 = 0; b2 < spec.blocks; b2++) finalCws.push(dataBlocks[b2][i2]);
+          }
+          for (var i3 = 0; i3 < spec.ecPerBlock; i3++) {
+            for (var b3 = 0; b3 < spec.blocks; b3++) finalCws.push(ecBlocks[b3][i3]);
+          }
+          return { spec: spec, codewords: finalCws };
+        }
+
+        function encodeQrMatrix(text) {
+          var bytes = toUtf8Bytes(text);
+          var built = buildCodewords(bytes);
+          var spec = built.spec;
+          var size = spec.v * 4 + 17;
+          var modules = new Array(size);
+          var isFunc = new Array(size);
+          for (var r = 0; r < size; r++) {
+            modules[r] = new Array(size).fill(false);
+            isFunc[r] = new Array(size).fill(false);
+          }
+
+          function setFunc(r, c, dark) {
+            if (r >= 0 && r < size && c >= 0 && c < size) {
+              modules[r][c] = dark;
+              isFunc[r][c] = true;
+            }
+          }
+
+          function drawFinder(top, left) {
+            for (var dy = -1; dy <= 7; dy++) {
+              for (var dx = -1; dx <= 7; dx++) {
+                var r = top + dy;
+                var c = left + dx;
+                if (r < 0 || r >= size || c < 0 || c >= size) continue;
+                var inBox = dy >= 0 && dy <= 6 && dx >= 0 && dx <= 6;
+                var dark =
+                  inBox &&
+                  (dy === 0 ||
+                    dy === 6 ||
+                    dx === 0 ||
+                    dx === 6 ||
+                    (dy >= 2 && dy <= 4 && dx >= 2 && dx <= 4));
+                setFunc(r, c, dark);
+              }
+            }
+          }
+
+          drawFinder(0, 0);
+          drawFinder(0, size - 7);
+          drawFinder(size - 7, 0);
+
+          // Timing patterns
+          for (var i = 8; i < size - 8; i++) {
+            setFunc(6, i, i % 2 === 0);
+            setFunc(i, 6, i % 2 === 0);
+          }
+
+          // Alignment patterns
+          var ac = spec.align;
+          for (var ai = 0; ai < ac.length; ai++) {
+            for (var aj = 0; aj < ac.length; aj++) {
+              var ar = ac[ai];
+              var acol = ac[aj];
+              if (
+                (ar === 6 && acol === 6) ||
+                (ar === 6 && acol === size - 7) ||
+                (ar === size - 7 && acol === 6)
+              ) {
+                continue;
+              }
+              for (var dr = -2; dr <= 2; dr++) {
+                for (var dc = -2; dc <= 2; dc++) {
+                  var darkA = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+                  setFunc(ar + dr, acol + dc, darkA);
+                }
+              }
+            }
+          }
+
+          // Reserve format info areas + dark module
+          for (var f = 0; f < 9; f++) {
+            if (f !== 6) {
+              setFunc(8, f, false);
+              setFunc(f, 8, false);
+            }
+          }
+          for (var f2 = 0; f2 < 8; f2++) {
+            setFunc(8, size - 1 - f2, false);
+            setFunc(size - 1 - f2, 8, false);
+          }
+          setFunc(size - 8, 8, true);
+
+          // Version info for v >= 7
+          if (spec.v >= 7) {
+            var rem = spec.v;
+            for (var vi = 0; vi < 12; vi++) {
+              rem = (rem << 1) ^ ((rem >> 11) * 0x1f25);
+            }
+            var vBits = (spec.v << 12) | rem;
+            for (var bi = 0; bi < 18; bi++) {
+              var bit = ((vBits >> bi) & 1) === 1;
+              var a = size - 11 + (bi % 3);
+              var b = Math.floor(bi / 3);
+              setFunc(a, b, bit);
+              setFunc(b, a, bit);
+            }
+          }
+
+          // Place data codewords in zig-zag
+          var cws = built.codewords;
+          var bitIdx = 0;
+          var totalBits = cws.length * 8;
+          for (var right = size - 1; right >= 1; right -= 2) {
+            if (right === 6) right = 5;
+            for (var vert = 0; vert < size; vert++) {
+              for (var j = 0; j < 2; j++) {
+                var col = right - j;
+                var upward = ((right + 1) & 2) === 0;
+                var row = upward ? size - 1 - vert : vert;
+                if (!isFunc[row][col] && bitIdx < totalBits) {
+                  var cwVal = cws[bitIdx >> 3];
+                  var bitVal = ((cwVal >> (7 - (bitIdx & 7))) & 1) === 1;
+                  modules[row][col] = bitVal;
+                  bitIdx++;
+                }
+              }
+            }
+          }
+
+          // Apply mask 0 ((r + c) % 2 === 0) and write format info for Level L (01) + Mask 0 (000) => 0x77c4
+          for (var r2 = 0; r2 < size; r2++) {
+            for (var c2 = 0; c2 < size; c2++) {
+              if (!isFunc[r2][c2] && (r2 + c2) % 2 === 0) {
+                modules[r2][c2] = !modules[r2][c2];
+              }
+            }
+          }
+
+          var fmt = 0x77c4; // EC L (01), Mask 0 (000) with BCH + XOR 0x5412
+          for (var fi = 0; fi < 15; fi++) {
+            var fbit = ((fmt >> fi) & 1) === 1;
+            if (fi < 6) modules[fi][8] = fbit;
+            else if (fi < 8) modules[fi + 1][8] = fbit;
+            else modules[size - 15 + fi][8] = fbit;
+
+            if (fi < 8) modules[8][size - 1 - fi] = fbit;
+            else if (fi < 9) modules[8][15 - fi] = fbit;
+            else modules[8][14 - fi] = fbit;
+          }
+
+          return modules;
+        }
+
+        function renderQrToCanvas(canvas, text) {
+          var matrix = encodeQrMatrix(text);
+          var n = matrix.length;
+          var quiet = 3;
+          var total = n + quiet * 2;
+          var scale = Math.max(4, Math.floor(220 / total));
+          var px = total * scale;
+          canvas.width = px;
+          canvas.height = px;
+          var ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, px, px);
+          ctx.fillStyle = '#0f172a';
+          for (var r = 0; r < n; r++) {
+            for (var c = 0; c < n; c++) {
+              if (matrix[r][c]) {
+                ctx.fillRect((c + quiet) * scale, (r + quiet) * scale, scale, scale);
+              }
+            }
+          }
+        }
+
+        var canvas = document.getElementById('qr-canvas');
+        var urlTextEl = document.getElementById('qr-url-text');
+        var tabH5 = document.getElementById('qr-tab-h5');
+        var tabMini = document.getElementById('qr-tab-minigame');
+        var copyBtn = document.getElementById('btn-copy-portal-url');
+
+        var baseDirUrl = new URL('./', window.location.href).href;
+        var currentUrl = baseDirUrl;
+
+        function updateMode(isMini) {
+          currentUrl = isMini ? baseDirUrl + '?runtime=minigame' : baseDirUrl;
+          tabH5.classList.toggle('active', !isMini);
+          tabMini.classList.toggle('active', isMini);
+          urlTextEl.textContent = currentUrl;
+          renderQrToCanvas(canvas, currentUrl);
+        }
+
+        tabH5.addEventListener('click', function () {
+          updateMode(false);
+        });
+        tabMini.addEventListener('click', function () {
+          updateMode(true);
+        });
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(currentUrl).then(function () {
+              copyBtn.textContent = '已复制链接 ✓';
+            });
+          } else {
+            copyBtn.textContent = '请长按上方地址栏复制';
+          }
+        });
+
+        updateMode(false);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,3157 @@
+{
+  "dynasties": [
+    "jin",
+    "south_dynasties",
+    "north_dynasties",
+    "sui",
+    "tang",
+    "five_dynasties",
+    "song",
+    "yuan",
+    "ming",
+    "qing",
+    "republic"
+  ],
+  "heroes": {
+    "programmer": {
+      "idle": {
+        "url": "./assets/characters/programmer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/programmer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/programmer_portrait.png",
+      "pose": "./assets/characters/programmer_pose.png"
+    },
+    "archaeologist": {
+      "idle": {
+        "url": "./assets/characters/archaeologist_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/archaeologist_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/archaeologist_portrait.png",
+      "pose": "./assets/characters/archaeologist_pose.png"
+    },
+    "bbq_boss": {
+      "idle": {
+        "url": "./assets/characters/bbq_boss_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/bbq_boss_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/bbq_boss_portrait.png",
+      "pose": "./assets/characters/bbq_boss_pose.png"
+    },
+    "cosplayer": {
+      "idle": {
+        "url": "./assets/characters/cosplayer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/cosplayer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/cosplayer_portrait.png",
+      "pose": "./assets/characters/cosplayer_pose.png"
+    },
+    "electrician": {
+      "idle": {
+        "url": "./assets/characters/electrician_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/electrician_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/electrician_portrait.png",
+      "pose": "./assets/characters/electrician_pose.png"
+    },
+    "milk_tea_girl": {
+      "idle": {
+        "url": "./assets/characters/milk_tea_girl_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "walk": {
+        "url": "./assets/characters/milk_tea_girl_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/characters/milk_tea_girl_portrait.png",
+      "pose": "./assets/characters/milk_tea_girl_pose.png"
+    }
+  },
+  "icons": {
+    "mechanical_keyboard": "./assets/icons/icon_mechanical_keyboard.png",
+    "luoyang_shovel": "./assets/icons/icon_luoyang_shovel.png",
+    "charcoal_skewers": "./assets/icons/icon_charcoal_skewers.png",
+    "folding_fan": "./assets/icons/icon_folding_fan.png",
+    "voltage_pliers": "./assets/icons/icon_voltage_pliers.png",
+    "shaker_cup": "./assets/icons/icon_shaker_cup.png",
+    "energy_drink": "./assets/icons/icon_energy_drink.png",
+    "magnifying_glass": "./assets/icons/icon_magnifying_glass.png",
+    "cumin_shaker": "./assets/icons/icon_cumin_shaker.png",
+    "makeup_spray": "./assets/icons/icon_makeup_spray.png",
+    "insulating_gloves": "./assets/icons/icon_insulating_gloves.png",
+    "sugar_syrup": "./assets/icons/icon_sugar_syrup.png",
+    "zero_hour_crash": "./assets/icons/icon_zero_hour_crash.png",
+    "relic_earthshaker": "./assets/icons/icon_relic_earthshaker.png",
+    "night_market_inferno": "./assets/icons/icon_night_market_inferno.png",
+    "dimensional_blade_parade": "./assets/icons/icon_dimensional_blade_parade.png",
+    "grid_thunderstorm": "./assets/icons/icon_grid_thunderstorm.png",
+    "blizzard_boba_storm": "./assets/icons/icon_blizzard_boba_storm.png",
+    "bronze_ding": "./assets/icons/icon_bronze_ding.png",
+    "mohist_crossbow": "./assets/icons/icon_mohist_crossbow.png",
+    "sky_lantern": "./assets/icons/icon_sky_lantern.png",
+    "pozhen_drum": "./assets/icons/icon_pozhen_drum.png",
+    "shenhuo_crow": "./assets/icons/icon_shenhuo_crow.png",
+    "gramophone_horn": "./assets/icons/icon_gramophone_horn.png",
+    "cosmetic_box": "./assets/icons/icon_cosmetic_box.png"
+  },
+  "projectiles": {
+    "proj_mechanical_keyboard": "./assets/projectiles/proj_mechanical_keyboard.png",
+    "proj_luoyang_shovel": "./assets/projectiles/proj_luoyang_shovel.png",
+    "proj_charcoal_skewers": "./assets/projectiles/proj_charcoal_skewers.png",
+    "proj_folding_fan": "./assets/projectiles/proj_folding_fan.png",
+    "proj_voltage_pliers": "./assets/projectiles/proj_voltage_pliers.png",
+    "proj_shaker_cup": "./assets/projectiles/proj_shaker_cup.png",
+    "proj_bronze_ding": "./assets/projectiles/proj_bronze_ding.png",
+    "proj_mohist_crossbow": "./assets/projectiles/proj_mohist_crossbow.png",
+    "proj_sky_lantern": "./assets/projectiles/proj_sky_lantern.png",
+    "proj_pozhen_drum": "./assets/projectiles/proj_pozhen_drum.png",
+    "proj_shenhuo_crow": "./assets/projectiles/proj_shenhuo_crow.png",
+    "proj_gramophone_horn": "./assets/projectiles/proj_gramophone_horn.png"
+  },
+  "vfx": {
+    "keyboard_crash_burst": {
+      "url": "./assets/vfx/keyboard_crash_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "relic_quake_ring": {
+      "url": "./assets/vfx/relic_quake_ring.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "charcoal_flame_pool": {
+      "url": "./assets/vfx/charcoal_flame_pool.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "fan_blade_wave": {
+      "url": "./assets/vfx/fan_blade_wave.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "voltage_arc_burst": {
+      "url": "./assets/vfx/voltage_arc_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "boba_blizzard_ring": {
+      "url": "./assets/vfx/boba_blizzard_ring.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    }
+  },
+  "ui": {
+    "stage_jin": {
+      "url": "./assets/ui/stage_jin.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_south_dynasties": {
+      "url": "./assets/ui/stage_south_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_north_dynasties": {
+      "url": "./assets/ui/stage_north_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_sui": {
+      "url": "./assets/ui/stage_sui.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_tang": {
+      "url": "./assets/ui/stage_tang.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_five_dynasties": {
+      "url": "./assets/ui/stage_five_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_song": {
+      "url": "./assets/ui/stage_song.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_yuan": {
+      "url": "./assets/ui/stage_yuan.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_ming": {
+      "url": "./assets/ui/stage_ming.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_qing": {
+      "url": "./assets/ui/stage_qing.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_republic": {
+      "url": "./assets/ui/stage_republic.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    }
+  },
+  "tiles": {
+    "jin_floor_base": "./assets/dynasties/jin/floor_base.png",
+    "jin_floor_v1": "./assets/dynasties/jin/floor_v1.png",
+    "jin_floor_v2": "./assets/dynasties/jin/floor_v2.png",
+    "jin_pillar": {
+      "url": "./assets/dynasties/jin/jin_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "jin_brazier": {
+      "url": "./assets/dynasties/jin/jin_rift_miasma.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "south_dynasties_floor_base": "./assets/dynasties/south_dynasties/floor_base.png",
+    "south_dynasties_floor_v1": "./assets/dynasties/south_dynasties/floor_v1.png",
+    "south_dynasties_floor_v2": "./assets/dynasties/south_dynasties/floor_v2.png",
+    "south_dynasties_pillar": {
+      "url": "./assets/dynasties/south_dynasties/south_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "south_dynasties_brazier": {
+      "url": "./assets/dynasties/south_dynasties/south_mist_mire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "north_dynasties_floor_base": "./assets/dynasties/north_dynasties/floor_base.png",
+    "north_dynasties_floor_v1": "./assets/dynasties/north_dynasties/floor_v1.png",
+    "north_dynasties_floor_v2": "./assets/dynasties/north_dynasties/floor_v2.png",
+    "north_dynasties_pillar": {
+      "url": "./assets/dynasties/north_dynasties/north_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "north_dynasties_brazier": {
+      "url": "./assets/dynasties/north_dynasties/north_iron_hoof.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "sui_floor_base": "./assets/dynasties/sui/floor_base.png",
+    "sui_floor_v1": "./assets/dynasties/sui/floor_v1.png",
+    "sui_floor_v2": "./assets/dynasties/sui/floor_v2.png",
+    "sui_pillar": {
+      "url": "./assets/dynasties/sui/sui_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "sui_brazier": {
+      "url": "./assets/dynasties/sui/sui_canal_surge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tang_floor_base": "./assets/dynasties/tang/floor_base.png",
+    "tang_floor_v1": "./assets/dynasties/tang/floor_v1.png",
+    "tang_floor_v2": "./assets/dynasties/tang/floor_v2.png",
+    "tang_pillar": {
+      "url": "./assets/dynasties/tang/tang_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tang_brazier": {
+      "url": "./assets/dynasties/tang/tang_pozhen_ring.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "five_dynasties_floor_base": "./assets/dynasties/five_dynasties/floor_base.png",
+    "five_dynasties_floor_v1": "./assets/dynasties/five_dynasties/floor_v1.png",
+    "five_dynasties_floor_v2": "./assets/dynasties/five_dynasties/floor_v2.png",
+    "five_dynasties_pillar": {
+      "url": "./assets/dynasties/five_dynasties/five_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "five_dynasties_brazier": {
+      "url": "./assets/dynasties/five_dynasties/fd_wildfire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "song_floor_base": "./assets/dynasties/song/floor_base.png",
+    "song_floor_v1": "./assets/dynasties/song/floor_v1.png",
+    "song_floor_v2": "./assets/dynasties/song/floor_v2.png",
+    "song_pillar": {
+      "url": "./assets/dynasties/song/song_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "song_brazier": {
+      "url": "./assets/dynasties/song/song_huashigang.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuan_floor_base": "./assets/dynasties/yuan/floor_base.png",
+    "yuan_floor_v1": "./assets/dynasties/yuan/floor_v1.png",
+    "yuan_floor_v2": "./assets/dynasties/yuan/floor_v2.png",
+    "yuan_pillar": {
+      "url": "./assets/dynasties/yuan/yuan_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "yuan_brazier": {
+      "url": "./assets/dynasties/yuan/yuan_trebuchet_zone.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ming_floor_base": "./assets/dynasties/ming/floor_base.png",
+    "ming_floor_v1": "./assets/dynasties/ming/floor_v1.png",
+    "ming_floor_v2": "./assets/dynasties/ming/floor_v2.png",
+    "ming_pillar": {
+      "url": "./assets/dynasties/ming/ming_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "ming_brazier": {
+      "url": "./assets/dynasties/ming/ming_fire_crow.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qing_floor_base": "./assets/dynasties/qing/floor_base.png",
+    "qing_floor_v1": "./assets/dynasties/qing/floor_v1.png",
+    "qing_floor_v2": "./assets/dynasties/qing/floor_v2.png",
+    "qing_pillar": {
+      "url": "./assets/dynasties/qing/qing_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "qing_brazier": {
+      "url": "./assets/dynasties/qing/qing_opium_haze.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "republic_floor_base": "./assets/dynasties/republic/floor_base.png",
+    "republic_floor_v1": "./assets/dynasties/republic/floor_v1.png",
+    "republic_floor_v2": "./assets/dynasties/republic/floor_v2.png",
+    "republic_pillar": {
+      "url": "./assets/dynasties/republic/republic_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "republic_brazier": {
+      "url": "./assets/dynasties/republic/rep_neon_shock.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    }
+  },
+  "props": {
+    "luoyang_copper_camels": {
+      "url": "./assets/dynasties/jin/luoyang_copper_camels.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "jin_pillar": {
+      "url": "./assets/dynasties/jin/jin_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "bronze_camel": {
+      "url": "./assets/dynasties/jin/bronze_camel.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "jin_rift_miasma": {
+      "url": "./assets/dynasties/jin/jin_rift_miasma.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "taicheng_palace": {
+      "url": "./assets/dynasties/south_dynasties/taicheng_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "south_dynasties_pillar": {
+      "url": "./assets/dynasties/south_dynasties/south_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "temple_incense": {
+      "url": "./assets/dynasties/south_dynasties/temple_incense.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "south_mist_mire": {
+      "url": "./assets/dynasties/south_dynasties/south_mist_mire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "chile_altar": {
+      "url": "./assets/dynasties/north_dynasties/chile_altar.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "north_dynasties_pillar": {
+      "url": "./assets/dynasties/north_dynasties/north_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "steppe_yurt": {
+      "url": "./assets/dynasties/north_dynasties/steppe_yurt.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "north_iron_hoof": {
+      "url": "./assets/dynasties/north_dynasties/north_iron_hoof.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "grand_canal_barge": {
+      "url": "./assets/dynasties/sui/grand_canal_barge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "sui_pillar": {
+      "url": "./assets/dynasties/sui/sui_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "canal_supply_barge": {
+      "url": "./assets/dynasties/sui/canal_supply_barge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "sui_canal_surge": {
+      "url": "./assets/dynasties/sui/sui_canal_surge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "xuanwu_gate": {
+      "url": "./assets/dynasties/tang/xuanwu_gate.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "tang_pillar": {
+      "url": "./assets/dynasties/tang/tang_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tang_lantern_rack": {
+      "url": "./assets/dynasties/tang/tang_lantern_rack.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tang_pozhen_ring": {
+      "url": "./assets/dynasties/tang/tang_pozhen_ring.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yanyun_pass": {
+      "url": "./assets/dynasties/five_dynasties/yanyun_pass.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "five_dynasties_pillar": {
+      "url": "./assets/dynasties/five_dynasties/five_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "beacon_crates": {
+      "url": "./assets/dynasties/five_dynasties/beacon_crates.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "fd_wildfire": {
+      "url": "./assets/dynasties/five_dynasties/fd_wildfire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "bianliang_bridge": {
+      "url": "./assets/dynasties/song/bianliang_bridge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "song_pillar": {
+      "url": "./assets/dynasties/song/song_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "song_porcelain_crate": {
+      "url": "./assets/dynasties/song/song_porcelain_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "song_huashigang": {
+      "url": "./assets/dynasties/song/song_huashigang.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "shangdu_palace": {
+      "url": "./assets/dynasties/yuan/shangdu_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "yuan_pillar": {
+      "url": "./assets/dynasties/yuan/yuan_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "yuan_treasure_cart": {
+      "url": "./assets/dynasties/yuan/yuan_treasure_cart.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuan_trebuchet_zone": {
+      "url": "./assets/dynasties/yuan/yuan_trebuchet_zone.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "forbidden_wumen": {
+      "url": "./assets/dynasties/ming/forbidden_wumen.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "ming_pillar": {
+      "url": "./assets/dynasties/ming/ming_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "ming_gong_crate": {
+      "url": "./assets/dynasties/ming/ming_gong_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ming_fire_crow": {
+      "url": "./assets/dynasties/ming/ming_fire_crow.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuanming_ruins": {
+      "url": "./assets/dynasties/qing/yuanming_ruins.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "qing_pillar": {
+      "url": "./assets/dynasties/qing/qing_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "qing_silver_vault": {
+      "url": "./assets/dynasties/qing/qing_silver_vault.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qing_opium_haze": {
+      "url": "./assets/dynasties/qing/qing_opium_haze.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "paramount_hall": {
+      "url": "./assets/dynasties/republic/paramount_hall.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "republic_pillar": {
+      "url": "./assets/dynasties/republic/republic_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "rep_gramophone_crate": {
+      "url": "./assets/dynasties/republic/rep_gramophone_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "rep_neon_shock": {
+      "url": "./assets/dynasties/republic/rep_neon_shock.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    }
+  },
+  "landmarks": {
+    "luoyang_copper_camels": {
+      "url": "./assets/dynasties/jin/luoyang_copper_camels.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "taicheng_palace": {
+      "url": "./assets/dynasties/south_dynasties/taicheng_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "chile_altar": {
+      "url": "./assets/dynasties/north_dynasties/chile_altar.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "grand_canal_barge": {
+      "url": "./assets/dynasties/sui/grand_canal_barge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "xuanwu_gate": {
+      "url": "./assets/dynasties/tang/xuanwu_gate.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "yanyun_pass": {
+      "url": "./assets/dynasties/five_dynasties/yanyun_pass.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "bianliang_bridge": {
+      "url": "./assets/dynasties/song/bianliang_bridge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "shangdu_palace": {
+      "url": "./assets/dynasties/yuan/shangdu_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "forbidden_wumen": {
+      "url": "./assets/dynasties/ming/forbidden_wumen.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "yuanming_ruins": {
+      "url": "./assets/dynasties/qing/yuanming_ruins.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "paramount_hall": {
+      "url": "./assets/dynasties/republic/paramount_hall.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    }
+  },
+  "hazards": {
+    "jin_rift_miasma": {
+      "url": "./assets/dynasties/jin/jin_rift_miasma.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "south_mist_mire": {
+      "url": "./assets/dynasties/south_dynasties/south_mist_mire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "north_iron_hoof": {
+      "url": "./assets/dynasties/north_dynasties/north_iron_hoof.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "sui_canal_surge": {
+      "url": "./assets/dynasties/sui/sui_canal_surge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tang_pozhen_ring": {
+      "url": "./assets/dynasties/tang/tang_pozhen_ring.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "fd_wildfire": {
+      "url": "./assets/dynasties/five_dynasties/fd_wildfire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "song_huashigang": {
+      "url": "./assets/dynasties/song/song_huashigang.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuan_trebuchet_zone": {
+      "url": "./assets/dynasties/yuan/yuan_trebuchet_zone.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ming_fire_crow": {
+      "url": "./assets/dynasties/ming/ming_fire_crow.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qing_opium_haze": {
+      "url": "./assets/dynasties/qing/qing_opium_haze.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "rep_neon_shock": {
+      "url": "./assets/dynasties/republic/rep_neon_shock.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    }
+  },
+  "enemies": {
+    "jin_spearman": {
+      "walk": {
+        "url": "./assets/dynasties/jin/jin_spearman_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/jin_spearman_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "jin_cavalry": {
+      "walk": {
+        "url": "./assets/dynasties/jin/jin_cavalry_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/jin_cavalry_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "jin_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/jin/jin_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/jin_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "jin_guard": {
+      "walk": {
+        "url": "./assets/dynasties/jin/jin_guard_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/jin_guard_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_zuti": {
+      "walk": {
+        "url": "./assets/dynasties/jin/elite_zuti_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/elite_zuti_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/elite_zuti_portrait.png"
+    },
+    "elite_liukun": {
+      "walk": {
+        "url": "./assets/dynasties/jin/elite_liukun_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/elite_liukun_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/elite_liukun_portrait.png"
+    },
+    "elite_xieyuan": {
+      "walk": {
+        "url": "./assets/dynasties/jin/elite_xieyuan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/elite_xieyuan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/elite_xieyuan_portrait.png"
+    },
+    "elite_huanwenwu": {
+      "walk": {
+        "url": "./assets/dynasties/jin/elite_huanwenwu_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/elite_huanwenwu_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/elite_huanwenwu_portrait.png"
+    },
+    "boss_simayan_p1": {
+      "walk": {
+        "url": "./assets/dynasties/jin/boss_simayan_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/boss_simayan_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/boss_simayan_p1_portrait.png"
+    },
+    "boss_simayan_p2": {
+      "walk": {
+        "url": "./assets/dynasties/jin/boss_simayan_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/jin/boss_simayan_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/jin/boss_simayan_p2_portrait.png"
+    },
+    "south_spearman": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/south_spearman_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/south_spearman_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "south_monk": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/south_monk_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/south_monk_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "south_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/south_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/south_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "south_shield": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/south_shield_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/south_shield_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_liuyu": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/elite_liuyu_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/elite_liuyu_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/elite_liuyu_portrait.png"
+    },
+    "elite_tandaoji": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/elite_tandaoji_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/elite_tandaoji_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/elite_tandaoji_portrait.png"
+    },
+    "elite_xiaoyan": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/elite_xiaoyan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/elite_xiaoyan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/elite_xiaoyan_portrait.png"
+    },
+    "elite_chenbaxian": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/elite_chenbaxian_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/elite_chenbaxian_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/elite_chenbaxian_portrait.png"
+    },
+    "boss_houjing_p1": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/boss_houjing_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/boss_houjing_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/boss_houjing_p1_portrait.png"
+    },
+    "boss_houjing_p2": {
+      "walk": {
+        "url": "./assets/dynasties/south_dynasties/boss_houjing_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/south_dynasties/boss_houjing_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/south_dynasties/boss_houjing_p2_portrait.png"
+    },
+    "north_cavalry": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/north_cavalry_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/north_cavalry_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "north_archer": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/north_archer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/north_archer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "north_halberd": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/north_halberd_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/north_halberd_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "north_cataphract": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/north_cataphract_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/north_cataphract_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_tuobagui": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/elite_tuobagui_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/elite_tuobagui_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/elite_tuobagui_portrait.png"
+    },
+    "elite_gaohuan": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/elite_gaohuan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/elite_gaohuan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/elite_gaohuan_portrait.png"
+    },
+    "elite_yuwentai": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/elite_yuwentai_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/elite_yuwentai_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/elite_yuwentai_portrait.png"
+    },
+    "elite_gaogong": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/elite_gaogong_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/elite_gaogong_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/elite_gaogong_portrait.png"
+    },
+    "boss_erzhurong_p1": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/boss_erzhurong_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/boss_erzhurong_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/boss_erzhurong_p1_portrait.png"
+    },
+    "boss_erzhurong_p2": {
+      "walk": {
+        "url": "./assets/dynasties/north_dynasties/boss_erzhurong_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/north_dynasties/boss_erzhurong_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/north_dynasties/boss_erzhurong_p2_portrait.png"
+    },
+    "sui_sailor": {
+      "walk": {
+        "url": "./assets/dynasties/sui/sui_sailor_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/sui_sailor_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "sui_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/sui/sui_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/sui_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "sui_halberd": {
+      "walk": {
+        "url": "./assets/dynasties/sui/sui_halberd_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/sui_halberd_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "sui_cavalry": {
+      "walk": {
+        "url": "./assets/dynasties/sui/sui_cavalry_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/sui_cavalry_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_hanqinbao": {
+      "walk": {
+        "url": "./assets/dynasties/sui/elite_hanqinbao_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/elite_hanqinbao_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/elite_hanqinbao_portrait.png"
+    },
+    "elite_heruobi": {
+      "walk": {
+        "url": "./assets/dynasties/sui/elite_heruobi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/elite_heruobi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/elite_heruobi_portrait.png"
+    },
+    "elite_yangsu": {
+      "walk": {
+        "url": "./assets/dynasties/sui/elite_yangsu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/elite_yangsu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/elite_yangsu_portrait.png"
+    },
+    "elite_yuwenji": {
+      "walk": {
+        "url": "./assets/dynasties/sui/elite_yuwenji_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/elite_yuwenji_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/elite_yuwenji_portrait.png"
+    },
+    "boss_yangguang_p1": {
+      "walk": {
+        "url": "./assets/dynasties/sui/boss_yangguang_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/boss_yangguang_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/boss_yangguang_p1_portrait.png"
+    },
+    "boss_yangguang_p2": {
+      "walk": {
+        "url": "./assets/dynasties/sui/boss_yangguang_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/sui/boss_yangguang_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/sui/boss_yangguang_p2_portrait.png"
+    },
+    "tang_halberd": {
+      "walk": {
+        "url": "./assets/dynasties/tang/tang_halberd_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/tang_halberd_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "tang_cavalry": {
+      "walk": {
+        "url": "./assets/dynasties/tang/tang_cavalry_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/tang_cavalry_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "tang_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/tang/tang_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/tang_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "tang_modao": {
+      "walk": {
+        "url": "./assets/dynasties/tang/tang_modao_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/tang_modao_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_qinqiongyu": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_qinqiongyu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_qinqiongyu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_qinqiongyu_portrait.png"
+    },
+    "elite_yuchijinghei": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_yuchijinghei_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_yuchijinghei_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_yuchijinghei_portrait.png"
+    },
+    "elite_chengzhifu": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_chengzhifu_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_chengzhifu_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_chengzhifu_portrait.png"
+    },
+    "elite_lijingwei": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_lijingwei_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_lijingwei_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_lijingwei_portrait.png"
+    },
+    "elite_xuelijian": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_xuelijian_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_xuelijian_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_xuelijian_portrait.png"
+    },
+    "elite_guofenyang": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_guofenyang_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_guofenyang_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_guofenyang_portrait.png"
+    },
+    "elite_lilinhuai": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_lilinhuai_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_lilinhuai_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_lilinhuai_portrait.png"
+    },
+    "elite_geshuzhen": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_geshuzhen_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_geshuzhen_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_geshuzhen_portrait.png"
+    },
+    "elite_anhushan": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_anhushan_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_anhushan_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_anhushan_portrait.png"
+    },
+    "elite_shinieming": {
+      "walk": {
+        "url": "./assets/dynasties/tang/elite_shinieming_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/elite_shinieming_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/elite_shinieming_portrait.png"
+    },
+    "boss_wuzhao_p1": {
+      "walk": {
+        "url": "./assets/dynasties/tang/boss_wuzhao_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/boss_wuzhao_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/boss_wuzhao_p1_portrait.png"
+    },
+    "boss_wuzhao_p2": {
+      "walk": {
+        "url": "./assets/dynasties/tang/boss_wuzhao_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/boss_wuzhao_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/boss_wuzhao_p2_portrait.png"
+    },
+    "boss_huangchao_p1": {
+      "walk": {
+        "url": "./assets/dynasties/tang/boss_huangchao_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/boss_huangchao_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/boss_huangchao_p1_portrait.png"
+    },
+    "boss_huangchao_p2": {
+      "walk": {
+        "url": "./assets/dynasties/tang/boss_huangchao_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/tang/boss_huangchao_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/tang/boss_huangchao_p2_portrait.png"
+    },
+    "fd_raider": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/fd_raider_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/fd_raider_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "fd_pikeman": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/fd_pikeman_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/fd_pikeman_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "fd_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/fd_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/fd_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "fd_heavy": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/fd_heavy_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/fd_heavy_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_likeyong": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/elite_likeyong_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/elite_likeyong_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/elite_likeyong_portrait.png"
+    },
+    "elite_zhuwen": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/elite_zhuwen_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/elite_zhuwen_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/elite_zhuwen_portrait.png"
+    },
+    "elite_licunxu": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/elite_licunxu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/elite_licunxu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/elite_licunxu_portrait.png"
+    },
+    "elite_chairong": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/elite_chairong_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/elite_chairong_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/elite_chairong_portrait.png"
+    },
+    "boss_shijingtang_p1": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/boss_shijingtang_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/boss_shijingtang_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/boss_shijingtang_p1_portrait.png"
+    },
+    "boss_shijingtang_p2": {
+      "walk": {
+        "url": "./assets/dynasties/five_dynasties/boss_shijingtang_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/five_dynasties/boss_shijingtang_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/five_dynasties/boss_shijingtang_p2_portrait.png"
+    },
+    "song_spearman": {
+      "walk": {
+        "url": "./assets/dynasties/song/song_spearman_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/song_spearman_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "song_crossbow": {
+      "walk": {
+        "url": "./assets/dynasties/song/song_crossbow_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/song_crossbow_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "song_cavalry": {
+      "walk": {
+        "url": "./assets/dynasties/song/song_cavalry_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/song_cavalry_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "song_iron_pagoda": {
+      "walk": {
+        "url": "./assets/dynasties/song/song_iron_pagoda_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/song_iron_pagoda_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_yuezhenbei": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_yuezhenbei_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_yuezhenbei_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_yuezhenbei_portrait.png"
+    },
+    "elite_hanliangchen": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_hanliangchen_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_hanliangchen_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_hanliangchen_portrait.png"
+    },
+    "elite_dimianqing": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_dimianqing_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_dimianqing_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_dimianqing_portrait.png"
+    },
+    "elite_yangwudi": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_yangwudi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_yangwudi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_yangwudi_portrait.png"
+    },
+    "elite_zongduhe": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_zongduhe_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_zongduhe_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_zongduhe_portrait.png"
+    },
+    "elite_mengpojin": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_mengpojin_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_mengpojin_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_mengpojin_portrait.png"
+    },
+    "elite_yucaishi": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_yucaishi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_yucaishi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_yucaishi_portrait.png"
+    },
+    "elite_gaocuju": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_gaocuju_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_gaocuju_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_gaocuju_portrait.png"
+    },
+    "elite_tongshumi": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_tongshumi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_tongshumi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_tongshumi_portrait.png"
+    },
+    "elite_fangmoni": {
+      "walk": {
+        "url": "./assets/dynasties/song/elite_fangmoni_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/elite_fangmoni_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/elite_fangmoni_portrait.png"
+    },
+    "boss_caijing_p1": {
+      "walk": {
+        "url": "./assets/dynasties/song/boss_caijing_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/boss_caijing_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/boss_caijing_p1_portrait.png"
+    },
+    "boss_caijing_p2": {
+      "walk": {
+        "url": "./assets/dynasties/song/boss_caijing_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/boss_caijing_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/boss_caijing_p2_portrait.png"
+    },
+    "boss_qinhui_p1": {
+      "walk": {
+        "url": "./assets/dynasties/song/boss_qinhui_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/boss_qinhui_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/boss_qinhui_p1_portrait.png"
+    },
+    "boss_qinhui_p2": {
+      "walk": {
+        "url": "./assets/dynasties/song/boss_qinhui_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/song/boss_qinhui_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/song/boss_qinhui_p2_portrait.png"
+    },
+    "yuan_archer": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/yuan_archer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/yuan_archer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "yuan_lancer": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/yuan_lancer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/yuan_lancer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "yuan_heavy": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/yuan_heavy_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/yuan_heavy_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "yuan_cannon": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/yuan_cannon_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/yuan_cannon_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_canglanghan": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_canglanghan_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_canglanghan_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_canglanghan_portrait.png"
+    },
+    "elite_badutong": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_badutong_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_badutong_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_badutong_portrait.png"
+    },
+    "elite_subutai": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_subutai_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_subutai_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_subutai_portrait.png"
+    },
+    "elite_zhebie": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_zhebie_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_zhebie_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_zhebie_portrait.png"
+    },
+    "elite_muhuali": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_muhuali_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_muhuali_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_muhuali_portrait.png"
+    },
+    "elite_boyan": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_boyan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_boyan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_boyan_portrait.png"
+    },
+    "elite_tuotuomu": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_tuotuomu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_tuotuomu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_tuotuomu_portrait.png"
+    },
+    "elite_kuokuo": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_kuokuo_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_kuokuo_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_kuokuo_portrait.png"
+    },
+    "elite_sangge": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_sangge_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_sangge_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_sangge_portrait.png"
+    },
+    "elite_chenjiujiang": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/elite_chenjiujiang_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/elite_chenjiujiang_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/elite_chenjiujiang_portrait.png"
+    },
+    "boss_ahema_p1": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/boss_ahema_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/boss_ahema_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/boss_ahema_p1_portrait.png"
+    },
+    "boss_ahema_p2": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/boss_ahema_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/boss_ahema_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/boss_ahema_p2_portrait.png"
+    },
+    "boss_tuohuan_p1": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/boss_tuohuan_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/boss_tuohuan_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/boss_tuohuan_p1_portrait.png"
+    },
+    "boss_tuohuan_p2": {
+      "walk": {
+        "url": "./assets/dynasties/yuan/boss_tuohuan_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/yuan/boss_tuohuan_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/yuan/boss_tuohuan_p2_portrait.png"
+    },
+    "ming_jinyi": {
+      "walk": {
+        "url": "./assets/dynasties/ming/ming_jinyi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/ming_jinyi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "ming_musketeer": {
+      "walk": {
+        "url": "./assets/dynasties/ming/ming_musketeer_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/ming_musketeer_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "ming_halberd": {
+      "walk": {
+        "url": "./assets/dynasties/ming/ming_halberd_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/ming_halberd_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "ming_cannon": {
+      "walk": {
+        "url": "./assets/dynasties/ming/ming_cannon_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/ming_cannon_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_qinantang": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_qinantang_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_qinantang_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_qinantang_portrait.png"
+    },
+    "elite_yuxujiang": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_yuxujiang_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_yuxujiang_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_yuxujiang_portrait.png"
+    },
+    "elite_xutiande": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_xutiande_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_xutiande_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_xutiande_portrait.png"
+    },
+    "elite_changshiwan": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_changshiwan_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_changshiwan_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_changshiwan_portrait.png"
+    },
+    "elite_yutingyi": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_yutingyi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_yutingyi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_yutingyi_portrait.png"
+    },
+    "elite_yuandushi": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_yuandushi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_yuandushi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_yuandushi_portrait.png"
+    },
+    "elite_zhengsanbao": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_zhengsanbao_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_zhengsanbao_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_zhengsanbao_portrait.png"
+    },
+    "elite_zhengchengfeng": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_zhengchengfeng_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_zhengchengfeng_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_zhengchengfeng_portrait.png"
+    },
+    "elite_yanqingci": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_yanqingci_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_yanqingci_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_yanqingci_portrait.png"
+    },
+    "elite_lichuangwang": {
+      "walk": {
+        "url": "./assets/dynasties/ming/elite_lichuangwang_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/elite_lichuangwang_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/elite_lichuangwang_portrait.png"
+    },
+    "boss_liujin_p1": {
+      "walk": {
+        "url": "./assets/dynasties/ming/boss_liujin_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/boss_liujin_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/boss_liujin_p1_portrait.png"
+    },
+    "boss_liujin_p2": {
+      "walk": {
+        "url": "./assets/dynasties/ming/boss_liujin_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/boss_liujin_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/boss_liujin_p2_portrait.png"
+    },
+    "boss_weizhongxian_p1": {
+      "walk": {
+        "url": "./assets/dynasties/ming/boss_weizhongxian_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/boss_weizhongxian_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/boss_weizhongxian_p1_portrait.png"
+    },
+    "boss_weizhongxian_p2": {
+      "walk": {
+        "url": "./assets/dynasties/ming/boss_weizhongxian_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/ming/boss_weizhongxian_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/ming/boss_weizhongxian_p2_portrait.png"
+    },
+    "qing_bannerman": {
+      "walk": {
+        "url": "./assets/dynasties/qing/qing_bannerman_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/qing_bannerman_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "qing_musket": {
+      "walk": {
+        "url": "./assets/dynasties/qing/qing_musket_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/qing_musket_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "qing_blade": {
+      "walk": {
+        "url": "./assets/dynasties/qing/qing_blade_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/qing_blade_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "qing_guard": {
+      "walk": {
+        "url": "./assets/dynasties/qing/qing_guard_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/qing_guard_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_duoergun": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_duoergun_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_duoergun_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_duoergun_portrait.png"
+    },
+    "elite_aoshaobao": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_aoshaobao_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_aoshaobao_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_aoshaobao_portrait.png"
+    },
+    "elite_wupingxi": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_wupingxi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_wupingxi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_wupingxi_portrait.png"
+    },
+    "elite_nianfuyuan": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_nianfuyuan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_nianfuyuan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_nianfuyuan_portrait.png"
+    },
+    "elite_yuerongzhai": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_yuerongzhai_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_yuerongzhai_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_yuerongzhai_portrait.png"
+    },
+    "elite_fukangan": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_fukangan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_fukangan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_fukangan_portrait.png"
+    },
+    "elite_linshaomu": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_linshaomu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_linshaomu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_linshaomu_portrait.png"
+    },
+    "elite_zengdisheng": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_zengdisheng_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_zengdisheng_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_zengdisheng_portrait.png"
+    },
+    "elite_zuojigao": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_zuojigao_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_zuojigao_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_zuojigao_portrait.png"
+    },
+    "elite_hongtianguo": {
+      "walk": {
+        "url": "./assets/dynasties/qing/elite_hongtianguo_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/elite_hongtianguo_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/elite_hongtianguo_portrait.png"
+    },
+    "boss_heshen_p1": {
+      "walk": {
+        "url": "./assets/dynasties/qing/boss_heshen_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/boss_heshen_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/boss_heshen_p1_portrait.png"
+    },
+    "boss_heshen_p2": {
+      "walk": {
+        "url": "./assets/dynasties/qing/boss_heshen_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/boss_heshen_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/boss_heshen_p2_portrait.png"
+    },
+    "boss_cixi_p1": {
+      "walk": {
+        "url": "./assets/dynasties/qing/boss_cixi_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/boss_cixi_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/boss_cixi_p1_portrait.png"
+    },
+    "boss_cixi_p2": {
+      "walk": {
+        "url": "./assets/dynasties/qing/boss_cixi_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/qing/boss_cixi_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/qing/boss_cixi_p2_portrait.png"
+    },
+    "rep_warlord": {
+      "walk": {
+        "url": "./assets/dynasties/republic/rep_warlord_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/rep_warlord_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "rep_pistol": {
+      "walk": {
+        "url": "./assets/dynasties/republic/rep_pistol_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/rep_pistol_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "rep_moto": {
+      "walk": {
+        "url": "./assets/dynasties/republic/rep_moto_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/rep_moto_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "rep_armor": {
+      "walk": {
+        "url": "./assets/dynasties/republic/rep_armor_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/rep_armor_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      }
+    },
+    "elite_zhangyuting": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_zhangyuting_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_zhangyuting_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_zhangyuting_portrait.png"
+    },
+    "elite_duanzhiquan": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_duanzhiquan_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_duanzhiquan_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_duanzhiquan_portrait.png"
+    },
+    "elite_wuziyu": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_wuziyu_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_wuziyu_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_wuziyu_portrait.png"
+    },
+    "elite_fenghuanzhang": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_fenghuanzhang_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_fenghuanzhang_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_fenghuanzhang_portrait.png"
+    },
+    "elite_caisongpo": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_caisongpo_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_caisongpo_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_caisongpo_portrait.png"
+    },
+    "elite_huangmapi": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_huangmapi_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_huangmapi_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_huangmapi_portrait.png"
+    },
+    "elite_dulb": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_dulb_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_dulb_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_dulb_portrait.png"
+    },
+    "elite_zhanggourou": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_zhanggourou_walk.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_zhanggourou_idle.png",
+        "frameWidth": 80,
+        "frameHeight": 80,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_zhanggourou_portrait.png"
+    },
+    "elite_jinbimo": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_jinbimo_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_jinbimo_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_jinbimo_portrait.png"
+    },
+    "elite_daiyunong": {
+      "walk": {
+        "url": "./assets/dynasties/republic/elite_daiyunong_walk.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/elite_daiyunong_idle.png",
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/elite_daiyunong_portrait.png"
+    },
+    "boss_yuanshikai_p1": {
+      "walk": {
+        "url": "./assets/dynasties/republic/boss_yuanshikai_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/boss_yuanshikai_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/boss_yuanshikai_p1_portrait.png"
+    },
+    "boss_yuanshikai_p2": {
+      "walk": {
+        "url": "./assets/dynasties/republic/boss_yuanshikai_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/boss_yuanshikai_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/boss_yuanshikai_p2_portrait.png"
+    },
+    "boss_yexiao_p1": {
+      "walk": {
+        "url": "./assets/dynasties/republic/boss_yexiao_p1_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/boss_yexiao_p1_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/boss_yexiao_p1_portrait.png"
+    },
+    "boss_yexiao_p2": {
+      "walk": {
+        "url": "./assets/dynasties/republic/boss_yexiao_p2_walk.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "idle": {
+        "url": "./assets/dynasties/republic/boss_yexiao_p2_idle.png",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "frames": 4
+      },
+      "portrait": "./assets/dynasties/republic/boss_yexiao_p2_portrait.png"
+    }
+  }
+}
