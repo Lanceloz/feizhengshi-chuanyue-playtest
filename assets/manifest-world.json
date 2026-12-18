@@ -1,0 +1,1303 @@
+{
+  "tiles": {
+    "floor_base": "./assets/tiles/floor_base.png",
+    "floor_v1": "./assets/tiles/floor_v1.png",
+    "floor_v2": "./assets/tiles/floor_v2.png",
+    "tileset_sheet": {
+      "url": "./assets/tiles/tileset_sheet.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "qin_pillar": {
+      "url": "./assets/tiles/qin_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "qin_brazier": {
+      "url": "./assets/tiles/qin_brazier.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "shang_floor_base": "./assets/dynasties/shang/floor_base.png",
+    "shang_floor_v1": "./assets/dynasties/shang/floor_v1.png",
+    "shang_floor_v2": "./assets/dynasties/shang/floor_v2.png",
+    "shang_totem": {
+      "url": "./assets/dynasties/shang/tribal_totem.png",
+      "frameWidth": 48,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "shang_paolao": {
+      "url": "./assets/dynasties/shang/paolao_pillar.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "west_zhou_floor_base": "./assets/dynasties/west_zhou/floor_base.png",
+    "west_zhou_floor_v1": "./assets/dynasties/west_zhou/floor_v1.png",
+    "west_zhou_floor_v2": "./assets/dynasties/west_zhou/floor_v2.png",
+    "west_zhou_pillar": {
+      "url": "./assets/dynasties/west_zhou/west_zhou_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "west_zhou_brazier": {
+      "url": "./assets/dynasties/west_zhou/lightning_pillar.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "east_zhou_floor_base": "./assets/dynasties/east_zhou/floor_base.png",
+    "east_zhou_floor_v1": "./assets/dynasties/east_zhou/floor_v1.png",
+    "east_zhou_floor_v2": "./assets/dynasties/east_zhou/floor_v2.png",
+    "east_zhou_pillar": {
+      "url": "./assets/dynasties/east_zhou/east_zhou_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "east_zhou_brazier": {
+      "url": "./assets/dynasties/east_zhou/ground_fissure.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "spring_autumn_floor_base": "./assets/dynasties/spring_autumn/floor_base.png",
+    "spring_autumn_floor_v1": "./assets/dynasties/spring_autumn/floor_v1.png",
+    "spring_autumn_floor_v2": "./assets/dynasties/spring_autumn/floor_v2.png",
+    "spring_autumn_pillar": {
+      "url": "./assets/dynasties/spring_autumn/spring_autumn_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "spring_autumn_brazier": {
+      "url": "./assets/dynasties/spring_autumn/chime_wave.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "warring_states_floor_base": "./assets/dynasties/warring_states/floor_base.png",
+    "warring_states_floor_v1": "./assets/dynasties/warring_states/floor_v1.png",
+    "warring_states_floor_v2": "./assets/dynasties/warring_states/floor_v2.png",
+    "warring_states_pillar": {
+      "url": "./assets/dynasties/warring_states/warring_states_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "warring_states_brazier": {
+      "url": "./assets/dynasties/warring_states/arrow_volley.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "west_han_floor_base": "./assets/dynasties/west_han/tiles/floor_base.png",
+    "west_han_floor_v1": "./assets/dynasties/west_han/tiles/floor_v1.png",
+    "west_han_floor_v2": "./assets/dynasties/west_han/tiles/floor_v2.png",
+    "xin_floor_base": "./assets/dynasties/xin/tiles/floor_base.png",
+    "xin_floor_v1": "./assets/dynasties/xin/tiles/floor_v1.png",
+    "xin_floor_v2": "./assets/dynasties/xin/tiles/floor_v2.png",
+    "tk_floor_base": "./assets/dynasties/three_kingdoms/tiles/floor_base.png",
+    "three_kingdoms_floor_base": "./assets/dynasties/three_kingdoms/tiles/floor_base.png",
+    "tk_floor_v1": "./assets/dynasties/three_kingdoms/tiles/floor_v1.png",
+    "three_kingdoms_floor_v1": "./assets/dynasties/three_kingdoms/tiles/floor_v1.png",
+    "tk_floor_v2": "./assets/dynasties/three_kingdoms/tiles/floor_v2.png",
+    "three_kingdoms_floor_v2": "./assets/dynasties/three_kingdoms/tiles/floor_v2.png",
+    "xin_pillar": {
+      "url": "./assets/dynasties/xin/props/omen_totem.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "west_han_pillar": {
+      "url": "./assets/dynasties/west_han/props/west_han_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "west_han_brazier": {
+      "url": "./assets/dynasties/west_han/props/west_han_brazier.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1
+    },
+    "xin_brazier": {
+      "url": "./assets/dynasties/xin/props/xin_brazier.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1
+    },
+    "three_kingdoms_pillar": {
+      "url": "./assets/dynasties/three_kingdoms/props/three_kingdoms_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "three_kingdoms_brazier": {
+      "url": "./assets/dynasties/three_kingdoms/props/three_kingdoms_brazier.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1
+    },
+    "jin_floor_base": "./assets/dynasties/jin/floor_base.png",
+    "jin_floor_v1": "./assets/dynasties/jin/floor_v1.png",
+    "jin_floor_v2": "./assets/dynasties/jin/floor_v2.png",
+    "jin_pillar": {
+      "url": "./assets/dynasties/jin/jin_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "jin_brazier": {
+      "url": "./assets/dynasties/jin/jin_rift_miasma.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "south_dynasties_floor_base": "./assets/dynasties/south_dynasties/floor_base.png",
+    "south_dynasties_floor_v1": "./assets/dynasties/south_dynasties/floor_v1.png",
+    "south_dynasties_floor_v2": "./assets/dynasties/south_dynasties/floor_v2.png",
+    "south_dynasties_pillar": {
+      "url": "./assets/dynasties/south_dynasties/south_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "south_dynasties_brazier": {
+      "url": "./assets/dynasties/south_dynasties/south_mist_mire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "north_dynasties_floor_base": "./assets/dynasties/north_dynasties/floor_base.png",
+    "north_dynasties_floor_v1": "./assets/dynasties/north_dynasties/floor_v1.png",
+    "north_dynasties_floor_v2": "./assets/dynasties/north_dynasties/floor_v2.png",
+    "north_dynasties_pillar": {
+      "url": "./assets/dynasties/north_dynasties/north_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "north_dynasties_brazier": {
+      "url": "./assets/dynasties/north_dynasties/north_iron_hoof.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "sui_floor_base": "./assets/dynasties/sui/floor_base.png",
+    "sui_floor_v1": "./assets/dynasties/sui/floor_v1.png",
+    "sui_floor_v2": "./assets/dynasties/sui/floor_v2.png",
+    "sui_pillar": {
+      "url": "./assets/dynasties/sui/sui_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "sui_brazier": {
+      "url": "./assets/dynasties/sui/sui_canal_surge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tang_floor_base": "./assets/dynasties/tang/floor_base.png",
+    "tang_floor_v1": "./assets/dynasties/tang/floor_v1.png",
+    "tang_floor_v2": "./assets/dynasties/tang/floor_v2.png",
+    "tang_pillar": {
+      "url": "./assets/dynasties/tang/tang_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tang_brazier": {
+      "url": "./assets/dynasties/tang/tang_pozhen_ring.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "five_dynasties_floor_base": "./assets/dynasties/five_dynasties/floor_base.png",
+    "five_dynasties_floor_v1": "./assets/dynasties/five_dynasties/floor_v1.png",
+    "five_dynasties_floor_v2": "./assets/dynasties/five_dynasties/floor_v2.png",
+    "five_dynasties_pillar": {
+      "url": "./assets/dynasties/five_dynasties/five_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "five_dynasties_brazier": {
+      "url": "./assets/dynasties/five_dynasties/fd_wildfire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "song_floor_base": "./assets/dynasties/song/floor_base.png",
+    "song_floor_v1": "./assets/dynasties/song/floor_v1.png",
+    "song_floor_v2": "./assets/dynasties/song/floor_v2.png",
+    "song_pillar": {
+      "url": "./assets/dynasties/song/song_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "song_brazier": {
+      "url": "./assets/dynasties/song/song_huashigang.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuan_floor_base": "./assets/dynasties/yuan/floor_base.png",
+    "yuan_floor_v1": "./assets/dynasties/yuan/floor_v1.png",
+    "yuan_floor_v2": "./assets/dynasties/yuan/floor_v2.png",
+    "yuan_pillar": {
+      "url": "./assets/dynasties/yuan/yuan_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "yuan_brazier": {
+      "url": "./assets/dynasties/yuan/yuan_trebuchet_zone.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ming_floor_base": "./assets/dynasties/ming/floor_base.png",
+    "ming_floor_v1": "./assets/dynasties/ming/floor_v1.png",
+    "ming_floor_v2": "./assets/dynasties/ming/floor_v2.png",
+    "ming_pillar": {
+      "url": "./assets/dynasties/ming/ming_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "ming_brazier": {
+      "url": "./assets/dynasties/ming/ming_fire_crow.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qing_floor_base": "./assets/dynasties/qing/floor_base.png",
+    "qing_floor_v1": "./assets/dynasties/qing/floor_v1.png",
+    "qing_floor_v2": "./assets/dynasties/qing/floor_v2.png",
+    "qing_pillar": {
+      "url": "./assets/dynasties/qing/qing_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "qing_brazier": {
+      "url": "./assets/dynasties/qing/qing_opium_haze.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "republic_floor_base": "./assets/dynasties/republic/floor_base.png",
+    "republic_floor_v1": "./assets/dynasties/republic/floor_v1.png",
+    "republic_floor_v2": "./assets/dynasties/republic/floor_v2.png",
+    "republic_pillar": {
+      "url": "./assets/dynasties/republic/republic_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "republic_brazier": {
+      "url": "./assets/dynasties/republic/rep_neon_shock.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    }
+  },
+  "props": {
+    "qin_urn": {
+      "url": "./assets/props/qin_urn.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qin_crate": {
+      "url": "./assets/props/qin_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "zhaixing_pavilion": {
+      "url": "./assets/dynasties/shang/zhaixing_pavilion.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "zhaixing_dancers": {
+      "url": "./assets/dynasties/shang/zhaixing_dancers.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 7
+    },
+    "tribal_totem": {
+      "url": "./assets/dynasties/shang/tribal_totem.png",
+      "frameWidth": 48,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tribal_tent": {
+      "url": "./assets/dynasties/shang/tribal_tent.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "shang_tent": {
+      "url": "./assets/dynasties/shang/tribal_tent.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "wine_pool": {
+      "url": "./assets/dynasties/shang/wine_pool.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "paolao_pillar": {
+      "url": "./assets/dynasties/shang/paolao_pillar.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "fengshen_altar": {
+      "url": "./assets/dynasties/west_zhou/fengshen_altar.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "west_zhou_pillar": {
+      "url": "./assets/dynasties/west_zhou/west_zhou_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tribute_cart": {
+      "url": "./assets/dynasties/west_zhou/tribute_cart.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "lightning_pillar": {
+      "url": "./assets/dynasties/west_zhou/lightning_pillar.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "broken_cauldron": {
+      "url": "./assets/dynasties/east_zhou/broken_cauldron.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "east_zhou_pillar": {
+      "url": "./assets/dynasties/east_zhou/east_zhou_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "alchemy_box": {
+      "url": "./assets/dynasties/east_zhou/alchemy_box.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ground_fissure": {
+      "url": "./assets/dynasties/east_zhou/ground_fissure.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "chime_bell_terrace": {
+      "url": "./assets/dynasties/spring_autumn/chime_bell_terrace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "spring_autumn_pillar": {
+      "url": "./assets/dynasties/spring_autumn/spring_autumn_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "drum_rack": {
+      "url": "./assets/dynasties/spring_autumn/drum_rack.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "chime_wave": {
+      "url": "./assets/dynasties/spring_autumn/chime_wave.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "mohist_bastion": {
+      "url": "./assets/dynasties/warring_states/mohist_bastion.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "warring_states_pillar": {
+      "url": "./assets/dynasties/warring_states/warring_states_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "mohist_chest": {
+      "url": "./assets/dynasties/warring_states/mohist_chest.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "arrow_volley": {
+      "url": "./assets/dynasties/warring_states/arrow_volley.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "terracotta_kiln": {
+      "url": "./assets/dynasties/qin/props/terracotta_kiln.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "epang_palace": {
+      "url": "./assets/dynasties/qin/landmarks/epang_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "gold_colossus": {
+      "url": "./assets/dynasties/qin/props/gold_colossus.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "kiln_pit_dormant": {
+      "url": "./assets/dynasties/qin/props/kiln_pit_dormant.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "weiyang_gate": {
+      "url": "./assets/dynasties/west_han/landmarks/weiyang_gate.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "qilian_tent": {
+      "url": "./assets/dynasties/west_han/props/qilian_tent.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "frost_oil_pit": {
+      "url": "./assets/dynasties/west_han/props/frost_oil_pit.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1
+    },
+    "jiantai_astrolabe": {
+      "url": "./assets/dynasties/xin/landmarks/jiantai_astrolabe.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "omen_totem": {
+      "url": "./assets/dynasties/xin/props/omen_totem.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "chibi_warship": {
+      "url": "./assets/dynasties/three_kingdoms/landmarks/chibi_warship.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "bronze_sparrow_terrace": {
+      "url": "./assets/dynasties/three_kingdoms/landmarks/bronze_sparrow_terrace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "dongfeng_altar": {
+      "url": "./assets/dynasties/three_kingdoms/props/dongfeng_altar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "kiln_pit_cracking": {
+      "url": "./assets/dynasties/qin/props/kiln_pit_cracking.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 7
+    },
+    "kiln_ember": {
+      "url": "./assets/dynasties/qin/props/kiln_ember.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "frost_wind": {
+      "url": "./assets/dynasties/west_han/props/frost_wind.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "wolf_chest": {
+      "url": "./assets/dynasties/west_han/props/wolf_chest.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "coin_furnace": {
+      "url": "./assets/dynasties/xin/props/coin_furnace.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "meteor_strike": {
+      "url": "./assets/dynasties/xin/props/meteor_strike.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 7
+    },
+    "arrow_boat": {
+      "url": "./assets/dynasties/three_kingdoms/props/arrow_boat.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tk_wine_jar": {
+      "url": "./assets/dynasties/three_kingdoms/props/tk_wine_jar.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "chained_firelane": {
+      "url": "./assets/dynasties/three_kingdoms/props/chained_firelane.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 7
+    },
+    "luoyang_copper_camels": {
+      "url": "./assets/dynasties/jin/luoyang_copper_camels.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "jin_pillar": {
+      "url": "./assets/dynasties/jin/jin_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "bronze_camel": {
+      "url": "./assets/dynasties/jin/bronze_camel.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "jin_rift_miasma": {
+      "url": "./assets/dynasties/jin/jin_rift_miasma.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "taicheng_palace": {
+      "url": "./assets/dynasties/south_dynasties/taicheng_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "south_dynasties_pillar": {
+      "url": "./assets/dynasties/south_dynasties/south_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "temple_incense": {
+      "url": "./assets/dynasties/south_dynasties/temple_incense.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "south_mist_mire": {
+      "url": "./assets/dynasties/south_dynasties/south_mist_mire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "chile_altar": {
+      "url": "./assets/dynasties/north_dynasties/chile_altar.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "north_dynasties_pillar": {
+      "url": "./assets/dynasties/north_dynasties/north_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "steppe_yurt": {
+      "url": "./assets/dynasties/north_dynasties/steppe_yurt.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "north_iron_hoof": {
+      "url": "./assets/dynasties/north_dynasties/north_iron_hoof.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "grand_canal_barge": {
+      "url": "./assets/dynasties/sui/grand_canal_barge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "sui_pillar": {
+      "url": "./assets/dynasties/sui/sui_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "canal_supply_barge": {
+      "url": "./assets/dynasties/sui/canal_supply_barge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "sui_canal_surge": {
+      "url": "./assets/dynasties/sui/sui_canal_surge.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "xuanwu_gate": {
+      "url": "./assets/dynasties/tang/xuanwu_gate.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "tang_pillar": {
+      "url": "./assets/dynasties/tang/tang_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "tang_lantern_rack": {
+      "url": "./assets/dynasties/tang/tang_lantern_rack.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "tang_pozhen_ring": {
+      "url": "./assets/dynasties/tang/tang_pozhen_ring.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yanyun_pass": {
+      "url": "./assets/dynasties/five_dynasties/yanyun_pass.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "five_dynasties_pillar": {
+      "url": "./assets/dynasties/five_dynasties/five_dynasties_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "beacon_crates": {
+      "url": "./assets/dynasties/five_dynasties/beacon_crates.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "fd_wildfire": {
+      "url": "./assets/dynasties/five_dynasties/fd_wildfire.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "bianliang_bridge": {
+      "url": "./assets/dynasties/song/bianliang_bridge.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "song_pillar": {
+      "url": "./assets/dynasties/song/song_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "song_porcelain_crate": {
+      "url": "./assets/dynasties/song/song_porcelain_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "song_huashigang": {
+      "url": "./assets/dynasties/song/song_huashigang.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "shangdu_palace": {
+      "url": "./assets/dynasties/yuan/shangdu_palace.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "yuan_pillar": {
+      "url": "./assets/dynasties/yuan/yuan_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "yuan_treasure_cart": {
+      "url": "./assets/dynasties/yuan/yuan_treasure_cart.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuan_trebuchet_zone": {
+      "url": "./assets/dynasties/yuan/yuan_trebuchet_zone.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "forbidden_wumen": {
+      "url": "./assets/dynasties/ming/forbidden_wumen.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "ming_pillar": {
+      "url": "./assets/dynasties/ming/ming_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "ming_gong_crate": {
+      "url": "./assets/dynasties/ming/ming_gong_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "ming_fire_crow": {
+      "url": "./assets/dynasties/ming/ming_fire_crow.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "yuanming_ruins": {
+      "url": "./assets/dynasties/qing/yuanming_ruins.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "qing_pillar": {
+      "url": "./assets/dynasties/qing/qing_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "qing_silver_vault": {
+      "url": "./assets/dynasties/qing/qing_silver_vault.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "qing_opium_haze": {
+      "url": "./assets/dynasties/qing/qing_opium_haze.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "paramount_hall": {
+      "url": "./assets/dynasties/republic/paramount_hall.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 1
+    },
+    "republic_pillar": {
+      "url": "./assets/dynasties/republic/republic_pillar.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 1
+    },
+    "rep_gramophone_crate": {
+      "url": "./assets/dynasties/republic/rep_gramophone_crate.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    },
+    "rep_neon_shock": {
+      "url": "./assets/dynasties/republic/rep_neon_shock.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 7
+    }
+  },
+  "pickups": {
+    "xp_blue": "./assets/props/xp_blue.png",
+    "xp_green": "./assets/props/xp_green.png",
+    "xp_red": "./assets/props/xp_red.png",
+    "heal_meat": "./assets/props/heal_meat.png",
+    "coin_bag": "./assets/props/coin_bag.png",
+    "magnet_compass": "./assets/props/magnet_compass.png",
+    "screen_bomb": "./assets/props/screen_bomb.png",
+    "evolution_chest": "./assets/props/evolution_chest.png",
+    "evolution_chest_open": "./assets/props/evolution_chest_open.png"
+  },
+  "icons": {
+    "cleaver": "./assets/icons/icon_cleaver.png",
+    "gold_bait": "./assets/icons/icon_gold_bait.png",
+    "office_docs": "./assets/icons/icon_office_docs.png",
+    "ebike": "./assets/icons/icon_ebike.png",
+    "robovac": "./assets/icons/icon_robovac.png",
+    "square_speaker": "./assets/icons/icon_square_speaker.png",
+    "barcode_laser": "./assets/icons/icon_barcode_laser.png",
+    "shared_bike": "./assets/icons/icon_shared_bike.png",
+    "boba_tea": "./assets/icons/icon_boba_tea.png",
+    "drone_drop": "./assets/icons/icon_drone_drop.png",
+    "power_strip": "./assets/icons/icon_power_strip.png",
+    "chef_storm": "./assets/icons/icon_chef_storm.png",
+    "sky_bullion": "./assets/icons/icon_sky_bullion.png",
+    "deadline_storm": "./assets/icons/icon_deadline_storm.png",
+    "ebike_fleet": "./assets/icons/icon_ebike_fleet.png",
+    "robovac_gold": "./assets/icons/icon_robovac_gold.png",
+    "speaker_domain": "./assets/icons/icon_speaker_domain.png",
+    "laser_satellite": "./assets/icons/icon_laser_satellite.png",
+    "bike_fortress": "./assets/icons/icon_bike_fortress.png",
+    "braise_pot": "./assets/icons/icon_braise_pot.png",
+    "black_card": "./assets/icons/icon_black_card.png",
+    "iced_americano": "./assets/icons/icon_iced_americano.png",
+    "slack_guide": "./assets/icons/icon_slack_guide.png",
+    "lucky_cat": "./assets/icons/icon_lucky_cat.png",
+    "wifi_router": "./assets/icons/icon_wifi_router.png",
+    "power_bank": "./assets/icons/icon_power_bank.png",
+    "lumbar_cushion": "./assets/icons/icon_lumbar_cushion.png",
+    "talent_might": "./assets/icons/icon_talent_might.png",
+    "talent_vitality": "./assets/icons/icon_talent_vitality.png",
+    "talent_swiftness": "./assets/icons/icon_talent_swiftness.png",
+    "talent_greed": "./assets/icons/icon_talent_greed.png",
+    "talent_magnet": "./assets/icons/icon_talent_magnet.png",
+    "talent_haste": "./assets/icons/icon_talent_haste.png",
+    "icon_talent_armor": "./assets/icons/icon_talent_armor.png",
+    "icon_talent_recovery": "./assets/icons/icon_talent_recovery.png",
+    "icon_talent_area": "./assets/icons/icon_talent_area.png",
+    "icon_talent_proj_speed": "./assets/icons/icon_talent_proj_speed.png",
+    "icon_talent_duration": "./assets/icons/icon_talent_duration.png",
+    "icon_talent_amount": "./assets/icons/icon_talent_amount.png",
+    "icon_talent_luck": "./assets/icons/icon_talent_luck.png",
+    "icon_talent_growth": "./assets/icons/icon_talent_growth.png",
+    "icon_talent_curse": "./assets/icons/icon_talent_curse.png",
+    "icon_talent_revival": "./assets/icons/icon_talent_revival.png",
+    "icon_talent_defang": "./assets/icons/icon_talent_defang.png",
+    "icon_talent_reroll": "./assets/icons/icon_talent_reroll.png",
+    "icon_talent_skip": "./assets/icons/icon_talent_skip.png",
+    "icon_talent_banish": "./assets/icons/icon_talent_banish.png",
+    "durian_bomb": "./assets/icons/icon_durian_bomb.png",
+    "mini_fan": "./assets/icons/icon_mini_fan.png",
+    "durian_hurricane": "./assets/icons/icon_durian_hurricane.png",
+    "thermos_goji": "./assets/icons/icon_thermos_goji.png",
+    "coat_hanger": "./assets/icons/icon_coat_hanger.png",
+    "bug_zapper": "./assets/icons/icon_bug_zapper.png",
+    "car_washer": "./assets/icons/icon_car_washer.png",
+    "delivery_box": "./assets/icons/icon_delivery_box.png",
+    "silk_scarf": "./assets/icons/icon_silk_scarf.png",
+    "hair_clipper": "./assets/icons/icon_hair_clipper.png",
+    "traffic_cone": "./assets/icons/icon_traffic_cone.png",
+    "ring_light": "./assets/icons/icon_ring_light.png",
+    "silver_needles": "./assets/icons/icon_silver_needles.png",
+    "insulated_bag": "./assets/icons/icon_insulated_bag.png",
+    "floral_brooch": "./assets/icons/icon_floral_brooch.png",
+    "vip_hair_card": "./assets/icons/icon_vip_hair_card.png",
+    "sun_visor_glasses": "./assets/icons/icon_sun_visor_glasses.png",
+    "lapel_mic": "./assets/icons/icon_lapel_mic.png",
+    "herbal_sachet": "./assets/icons/icon_herbal_sachet.png",
+    "delivery_blitz": "./assets/icons/icon_delivery_blitz.png",
+    "scarf_tempest": "./assets/icons/icon_scarf_tempest.png",
+    "salon_tornado": "./assets/icons/icon_salon_tornado.png",
+    "exam_minefield": "./assets/icons/icon_exam_minefield.png",
+    "livestream_supernova": "./assets/icons/icon_livestream_supernova.png",
+    "acupuncture_rain": "./assets/icons/icon_acupuncture_rain.png",
+    "mechanical_keyboard": "./assets/icons/icon_mechanical_keyboard.png",
+    "luoyang_shovel": "./assets/icons/icon_luoyang_shovel.png",
+    "charcoal_skewers": "./assets/icons/icon_charcoal_skewers.png",
+    "folding_fan": "./assets/icons/icon_folding_fan.png",
+    "voltage_pliers": "./assets/icons/icon_voltage_pliers.png",
+    "shaker_cup": "./assets/icons/icon_shaker_cup.png",
+    "energy_drink": "./assets/icons/icon_energy_drink.png",
+    "magnifying_glass": "./assets/icons/icon_magnifying_glass.png",
+    "cumin_shaker": "./assets/icons/icon_cumin_shaker.png",
+    "makeup_spray": "./assets/icons/icon_makeup_spray.png",
+    "insulating_gloves": "./assets/icons/icon_insulating_gloves.png",
+    "sugar_syrup": "./assets/icons/icon_sugar_syrup.png",
+    "zero_hour_crash": "./assets/icons/icon_zero_hour_crash.png",
+    "relic_earthshaker": "./assets/icons/icon_relic_earthshaker.png",
+    "night_market_inferno": "./assets/icons/icon_night_market_inferno.png",
+    "dimensional_blade_parade": "./assets/icons/icon_dimensional_blade_parade.png",
+    "grid_thunderstorm": "./assets/icons/icon_grid_thunderstorm.png",
+    "blizzard_boba_storm": "./assets/icons/icon_blizzard_boba_storm.png",
+    "bronze_ding": "./assets/icons/icon_bronze_ding.png",
+    "mohist_crossbow": "./assets/icons/icon_mohist_crossbow.png",
+    "sky_lantern": "./assets/icons/icon_sky_lantern.png",
+    "pozhen_drum": "./assets/icons/icon_pozhen_drum.png",
+    "shenhuo_crow": "./assets/icons/icon_shenhuo_crow.png",
+    "gramophone_horn": "./assets/icons/icon_gramophone_horn.png",
+    "cosmetic_box": "./assets/icons/icon_cosmetic_box.png"
+  },
+  "projectiles": {
+    "proj_cleaver": "./assets/icons/proj_cleaver.png",
+    "proj_gold_pile": "./assets/icons/proj_gold_pile.png",
+    "proj_pdf": "./assets/icons/proj_pdf.png",
+    "proj_ppt": "./assets/icons/proj_ppt.png",
+    "proj_excel": "./assets/icons/proj_excel.png",
+    "proj_ebike": "./assets/icons/proj_ebike.png",
+    "proj_robovac": "./assets/icons/proj_robovac.png",
+    "proj_bike": "./assets/icons/proj_bike.png",
+    "proj_boba": "./assets/icons/proj_boba.png",
+    "proj_crate": "./assets/icons/proj_crate.png",
+    "proj_qin_bolt": "./assets/icons/proj_qin_bolt.png",
+    "proj_bamboo_scroll": "./assets/icons/proj_bamboo_scroll.png",
+    "proj_durian_bomb": "./assets/projectiles/proj_durian_bomb.png",
+    "proj_durian_hurricane": "./assets/projectiles/proj_durian_hurricane.png",
+    "proj_thermos_goji": "./assets/projectiles/proj_thermos_goji.png",
+    "proj_coat_hanger": "./assets/projectiles/proj_coat_hanger.png",
+    "proj_bug_zapper": "./assets/projectiles/proj_bug_zapper.png",
+    "proj_car_washer": "./assets/projectiles/proj_car_washer.png",
+    "proj_delivery_box": "./assets/projectiles/proj_delivery_box.png",
+    "proj_silk_scarf": "./assets/projectiles/proj_silk_scarf.png",
+    "proj_hair_clipper": "./assets/projectiles/proj_hair_clipper.png",
+    "proj_traffic_cone": "./assets/projectiles/proj_traffic_cone.png",
+    "proj_ring_light": "./assets/projectiles/proj_ring_light.png",
+    "proj_silver_needles": "./assets/projectiles/proj_silver_needles.png",
+    "proj_mechanical_keyboard": "./assets/projectiles/proj_mechanical_keyboard.png",
+    "proj_luoyang_shovel": "./assets/projectiles/proj_luoyang_shovel.png",
+    "proj_charcoal_skewers": "./assets/projectiles/proj_charcoal_skewers.png",
+    "proj_folding_fan": "./assets/projectiles/proj_folding_fan.png",
+    "proj_voltage_pliers": "./assets/projectiles/proj_voltage_pliers.png",
+    "proj_shaker_cup": "./assets/projectiles/proj_shaker_cup.png",
+    "proj_bronze_ding": "./assets/projectiles/proj_bronze_ding.png",
+    "proj_mohist_crossbow": "./assets/projectiles/proj_mohist_crossbow.png",
+    "proj_sky_lantern": "./assets/projectiles/proj_sky_lantern.png",
+    "proj_pozhen_drum": "./assets/projectiles/proj_pozhen_drum.png",
+    "proj_shenhuo_crow": "./assets/projectiles/proj_shenhuo_crow.png",
+    "proj_gramophone_horn": "./assets/projectiles/proj_gramophone_horn.png"
+  },
+  "vfx": {
+    "slash_fire": {
+      "url": "./assets/vfx/slash_fire.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "gold_explosion": {
+      "url": "./assets/vfx/gold_explosion.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "lightning_arc": {
+      "url": "./assets/vfx/lightning_arc.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "bass_ring": {
+      "url": "./assets/vfx/bass_ring.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "poison_cloud": {
+      "url": "./assets/vfx/poison_cloud.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "rift_burst": {
+      "url": "./assets/vfx/rift_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "durian_odor_cloud": {
+      "url": "./assets/vfx/durian_odor_cloud.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "durian_hurricane_vfx": {
+      "url": "./assets/vfx/durian_hurricane_vfx.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "thermos_goji_pool": {
+      "url": "./assets/vfx/thermos_goji_pool.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "bug_zapper_arc": {
+      "url": "./assets/vfx/bug_zapper_arc.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "car_washer_jet": {
+      "url": "./assets/vfx/car_washer_jet.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 5
+    },
+    "chili_oil_pool": {
+      "url": "./assets/vfx/chili_oil_pool.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "scarf_petal_wave": {
+      "url": "./assets/vfx/scarf_petal_wave.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "ring_light_flash": {
+      "url": "./assets/vfx/ring_light_flash.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "cupping_fire_burst": {
+      "url": "./assets/vfx/cupping_fire_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "keyboard_crash_burst": {
+      "url": "./assets/vfx/keyboard_crash_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "relic_quake_ring": {
+      "url": "./assets/vfx/relic_quake_ring.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "charcoal_flame_pool": {
+      "url": "./assets/vfx/charcoal_flame_pool.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "fan_blade_wave": {
+      "url": "./assets/vfx/fan_blade_wave.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "voltage_arc_burst": {
+      "url": "./assets/vfx/voltage_arc_burst.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    },
+    "boba_blizzard_ring": {
+      "url": "./assets/vfx/boba_blizzard_ring.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8
+    }
+  },
+  "ui": {
+    "title_banner": {
+      "url": "./assets/ui/title_banner.png",
+      "frameWidth": 270,
+      "frameHeight": 160,
+      "frames": 1
+    },
+    "panel_bronze_modern": {
+      "url": "./assets/ui/panel_bronze_modern.png",
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "frames": 1
+    },
+    "card_frame": {
+      "url": "./assets/ui/card_frame.png",
+      "frameWidth": 128,
+      "frameHeight": 160,
+      "frames": 1
+    },
+    "hub_backdrop": {
+      "url": "./assets/ui/hub_backdrop.png",
+      "frameWidth": 180,
+      "frameHeight": 320,
+      "frames": 1
+    },
+    "stage_qin": {
+      "url": "./assets/ui/stage_qin_up.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_han_locked": {
+      "url": "./assets/ui/stage_han_locked.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_tang_locked": {
+      "url": "./assets/ui/stage_tang_locked.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "splash_poster": {
+      "url": "./assets/ui/splash_poster.png",
+      "frameWidth": 224,
+      "frameHeight": 396,
+      "frames": 1
+    },
+    "stage_shang": {
+      "url": "./assets/ui/stage_shang.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_west_zhou": {
+      "url": "./assets/ui/stage_west_zhou.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_east_zhou": {
+      "url": "./assets/ui/stage_east_zhou.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_spring_autumn": {
+      "url": "./assets/ui/stage_spring_autumn.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_warring_states": {
+      "url": "./assets/ui/stage_warring_states.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_qin_up": {
+      "url": "./assets/ui/stage_qin_up.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_west_han": {
+      "url": "./assets/ui/stage_west_han.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_xin": {
+      "url": "./assets/ui/stage_xin.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "stage_three_kingdoms": {
+      "url": "./assets/ui/stage_three_kingdoms.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frames": 1
+    },
+    "splash_keyart": "./assets/ui/splash_keyart.jpg",
+    "logo_art_title": "./assets/ui/logo_art_title.png",
+    "stage_jin": {
+      "url": "./assets/ui/stage_jin.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_south_dynasties": {
+      "url": "./assets/ui/stage_south_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_north_dynasties": {
+      "url": "./assets/ui/stage_north_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_sui": {
+      "url": "./assets/ui/stage_sui.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_tang": {
+      "url": "./assets/ui/stage_tang.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_five_dynasties": {
+      "url": "./assets/ui/stage_five_dynasties.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_song": {
+      "url": "./assets/ui/stage_song.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_yuan": {
+      "url": "./assets/ui/stage_yuan.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_ming": {
+      "url": "./assets/ui/stage_ming.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_qing": {
+      "url": "./assets/ui/stage_qing.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    },
+    "stage_republic": {
+      "url": "./assets/ui/stage_republic.png",
+      "frameWidth": 192,
+      "frameHeight": 108,
+      "frames": 1
+    }
+  }
+}
