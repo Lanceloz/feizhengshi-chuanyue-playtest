@@ -1,0 +1,408 @@
+{
+  "lobby": {
+    "loopStartSec": 0.98361,
+    "loopEndSec": 40.04229,
+    "durationSec": 40.5431,
+    "bpm": 122
+  },
+  "shang_star": {
+    "normal": {
+      "loopStartSec": 4.428,
+      "loopEndSec": 74.316,
+      "durationSec": 74.736,
+      "bpm": 109.89011
+    },
+    "elite": {
+      "loopStartSec": 1.908,
+      "loopEndSec": 31.476,
+      "durationSec": 31.896,
+      "bpm": 129.87013
+    },
+    "boss": {
+      "loopStartSec": 3.324,
+      "loopEndSec": 42.492,
+      "durationSec": 42.912,
+      "bpm": 147.058824
+    }
+  },
+  "west_zhou": {
+    "normal": {
+      "loopStartSec": 4.092,
+      "loopEndSec": 68.604,
+      "durationSec": 69.024,
+      "bpm": 119.047619
+    },
+    "elite": {
+      "loopStartSec": 1.812,
+      "loopEndSec": 29.844,
+      "durationSec": 30.264,
+      "bpm": 136.986301
+    },
+    "boss": {
+      "loopStartSec": 3.18,
+      "loopEndSec": 40.62,
+      "durationSec": 41.04,
+      "bpm": 153.846154
+    }
+  },
+  "east_zhou": {
+    "normal": {
+      "loopStartSec": 4.044,
+      "loopEndSec": 67.788,
+      "durationSec": 68.208,
+      "bpm": 120.481928
+    },
+    "elite": {
+      "loopStartSec": 1.788,
+      "loopEndSec": 29.436,
+      "durationSec": 29.856,
+      "bpm": 138.888889
+    },
+    "boss": {
+      "loopStartSec": 3.132,
+      "loopEndSec": 39.996,
+      "durationSec": 40.416,
+      "bpm": 156.25
+    }
+  },
+  "spring_autumn": {
+    "normal": {
+      "loopStartSec": 3.9,
+      "loopEndSec": 65.34,
+      "durationSec": 65.76,
+      "bpm": 125.0
+    },
+    "elite": {
+      "loopStartSec": 1.764,
+      "loopEndSec": 29.028,
+      "durationSec": 29.448,
+      "bpm": 140.84507
+    },
+    "boss": {
+      "loopStartSec": 3.084,
+      "loopEndSec": 39.372,
+      "durationSec": 39.792,
+      "bpm": 158.730159
+    }
+  },
+  "warring_states": {
+    "normal": {
+      "loopStartSec": 3.66,
+      "loopEndSec": 61.26,
+      "durationSec": 61.68,
+      "bpm": 133.333333
+    },
+    "elite": {
+      "loopStartSec": 1.668,
+      "loopEndSec": 27.396,
+      "durationSec": 27.816,
+      "bpm": 149.253731
+    },
+    "boss": {
+      "loopStartSec": 2.988,
+      "loopEndSec": 38.124,
+      "durationSec": 38.544,
+      "bpm": 163.934426
+    }
+  },
+  "qin_palace": {
+    "normal": {
+      "loopStartSec": 4.044,
+      "loopEndSec": 67.788,
+      "durationSec": 68.208,
+      "bpm": 120.481928
+    },
+    "elite": {
+      "loopStartSec": 1.788,
+      "loopEndSec": 29.436,
+      "durationSec": 29.856,
+      "bpm": 138.888889
+    },
+    "boss": {
+      "loopStartSec": 3.132,
+      "loopEndSec": 39.996,
+      "durationSec": 40.416,
+      "bpm": 156.25
+    }
+  },
+  "west_han": {
+    "normal": {
+      "loopStartSec": 3.852,
+      "loopEndSec": 64.524,
+      "durationSec": 64.944,
+      "bpm": 126.582278
+    },
+    "elite": {
+      "loopStartSec": 1.74,
+      "loopEndSec": 28.62,
+      "durationSec": 29.04,
+      "bpm": 142.857143
+    },
+    "boss": {
+      "loopStartSec": 3.084,
+      "loopEndSec": 39.372,
+      "durationSec": 39.792,
+      "bpm": 158.730159
+    }
+  },
+  "xin_wangmang": {
+    "normal": {
+      "loopStartSec": 4.188,
+      "loopEndSec": 70.236,
+      "durationSec": 70.656,
+      "bpm": 116.27907
+    },
+    "elite": {
+      "loopStartSec": 1.836,
+      "loopEndSec": 30.252,
+      "durationSec": 30.672,
+      "bpm": 135.135135
+    },
+    "boss": {
+      "loopStartSec": 3.228,
+      "loopEndSec": 41.244,
+      "durationSec": 41.664,
+      "bpm": 151.515152
+    }
+  },
+  "three_kingdoms": {
+    "normal": {
+      "loopStartSec": 3.756,
+      "loopEndSec": 62.892,
+      "durationSec": 63.312,
+      "bpm": 129.87013
+    },
+    "elite": {
+      "loopStartSec": 1.716,
+      "loopEndSec": 28.212,
+      "durationSec": 28.632,
+      "bpm": 144.927536
+    },
+    "boss": {
+      "loopStartSec": 2.988,
+      "loopEndSec": 38.124,
+      "durationSec": 38.544,
+      "bpm": 163.934426
+    }
+  },
+  "jin": {
+    "normal": {
+      "loopStartSec": 4.572,
+      "loopEndSec": 76.764,
+      "durationSec": 77.184,
+      "bpm": 106.382979
+    },
+    "elite": {
+      "loopStartSec": 1.956,
+      "loopEndSec": 32.292,
+      "durationSec": 32.712,
+      "bpm": 126.582278
+    },
+    "boss": {
+      "loopStartSec": 3.372,
+      "loopEndSec": 43.116,
+      "durationSec": 43.536,
+      "bpm": 144.927536
+    }
+  },
+  "south_dynasties": {
+    "normal": {
+      "loopStartSec": 4.524,
+      "loopEndSec": 75.948,
+      "durationSec": 76.368,
+      "bpm": 107.526882
+    },
+    "elite": {
+      "loopStartSec": 1.932,
+      "loopEndSec": 31.884,
+      "durationSec": 32.304,
+      "bpm": 128.205128
+    },
+    "boss": {
+      "loopStartSec": 3.324,
+      "loopEndSec": 42.492,
+      "durationSec": 42.912,
+      "bpm": 147.058824
+    }
+  },
+  "north_dynasties": {
+    "normal": {
+      "loopStartSec": 3.708,
+      "loopEndSec": 62.076,
+      "durationSec": 62.496,
+      "bpm": 131.578947
+    },
+    "elite": {
+      "loopStartSec": 1.692,
+      "loopEndSec": 27.804,
+      "durationSec": 28.224,
+      "bpm": 147.058824
+    },
+    "boss": {
+      "loopStartSec": 3.036,
+      "loopEndSec": 38.748,
+      "durationSec": 39.168,
+      "bpm": 161.290323
+    }
+  },
+  "sui": {
+    "normal": {
+      "loopStartSec": 3.948,
+      "loopEndSec": 66.156,
+      "durationSec": 66.576,
+      "bpm": 123.45679
+    },
+    "elite": {
+      "loopStartSec": 1.788,
+      "loopEndSec": 29.436,
+      "durationSec": 29.856,
+      "bpm": 138.888889
+    },
+    "boss": {
+      "loopStartSec": 3.18,
+      "loopEndSec": 40.62,
+      "durationSec": 41.04,
+      "bpm": 153.846154
+    }
+  },
+  "tang": {
+    "normal": {
+      "loopStartSec": 3.612,
+      "loopEndSec": 60.444,
+      "durationSec": 60.864,
+      "bpm": 135.135135
+    },
+    "elite": {
+      "loopStartSec": 1.644,
+      "loopEndSec": 26.988,
+      "durationSec": 27.408,
+      "bpm": 151.515152
+    },
+    "boss": {
+      "loopStartSec": 2.94,
+      "loopEndSec": 37.5,
+      "durationSec": 37.92,
+      "bpm": 166.666667
+    }
+  },
+  "five_dynasties": {
+    "normal": {
+      "loopStartSec": 3.708,
+      "loopEndSec": 62.076,
+      "durationSec": 62.496,
+      "bpm": 131.578947
+    },
+    "elite": {
+      "loopStartSec": 1.692,
+      "loopEndSec": 27.804,
+      "durationSec": 28.224,
+      "bpm": 147.058824
+    },
+    "boss": {
+      "loopStartSec": 3.036,
+      "loopEndSec": 38.748,
+      "durationSec": 39.168,
+      "bpm": 161.290323
+    }
+  },
+  "song": {
+    "normal": {
+      "loopStartSec": 4.14,
+      "loopEndSec": 69.42,
+      "durationSec": 69.84,
+      "bpm": 117.647059
+    },
+    "elite": {
+      "loopStartSec": 1.812,
+      "loopEndSec": 29.844,
+      "durationSec": 30.264,
+      "bpm": 136.986301
+    },
+    "boss": {
+      "loopStartSec": 3.18,
+      "loopEndSec": 40.62,
+      "durationSec": 41.04,
+      "bpm": 153.846154
+    }
+  },
+  "yuan": {
+    "normal": {
+      "loopStartSec": 3.804,
+      "loopEndSec": 63.708,
+      "durationSec": 64.128,
+      "bpm": 128.205128
+    },
+    "elite": {
+      "loopStartSec": 1.692,
+      "loopEndSec": 27.804,
+      "durationSec": 28.224,
+      "bpm": 147.058824
+    },
+    "boss": {
+      "loopStartSec": 2.94,
+      "loopEndSec": 37.5,
+      "durationSec": 37.92,
+      "bpm": 166.666667
+    }
+  },
+  "ming": {
+    "normal": {
+      "loopStartSec": 3.9,
+      "loopEndSec": 65.34,
+      "durationSec": 65.76,
+      "bpm": 125.0
+    },
+    "elite": {
+      "loopStartSec": 1.764,
+      "loopEndSec": 29.028,
+      "durationSec": 29.448,
+      "bpm": 140.84507
+    },
+    "boss": {
+      "loopStartSec": 3.084,
+      "loopEndSec": 39.372,
+      "durationSec": 39.792,
+      "bpm": 158.730159
+    }
+  },
+  "qing": {
+    "normal": {
+      "loopStartSec": 4.38,
+      "loopEndSec": 73.5,
+      "durationSec": 73.92,
+      "bpm": 111.111111
+    },
+    "elite": {
+      "loopStartSec": 1.884,
+      "loopEndSec": 31.068,
+      "durationSec": 31.488,
+      "bpm": 131.578947
+    },
+    "boss": {
+      "loopStartSec": 3.276,
+      "loopEndSec": 41.868,
+      "durationSec": 42.288,
+      "bpm": 149.253731
+    }
+  },
+  "republic": {
+    "normal": {
+      "loopStartSec": 3.996,
+      "loopEndSec": 66.972,
+      "durationSec": 67.392,
+      "bpm": 121.95122
+    },
+    "elite": {
+      "loopStartSec": 1.764,
+      "loopEndSec": 29.028,
+      "durationSec": 29.448,
+      "bpm": 140.84507
+    },
+    "boss": {
+      "loopStartSec": 3.132,
+      "loopEndSec": 39.996,
+      "durationSec": 40.416,
+      "bpm": 156.25
+    }
+  }
+}
